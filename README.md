@@ -19,15 +19,13 @@ Change to the cloned directory
 cd data-engineering-infrastructure.git 
 ```
 
-Starting the cluster
+Starting the cluster (to run in background use: `docker-compose up -d`)
 
 ```bash
 docker-compose up
 ```
 
-> *NOTE:* To run in background use: `docker-compose up -d`
-
-Place your files (jupyter notebooks, etc.) under the *workspace/* folder
+> *NOTE:* Place your files (jupyter notebooks, etc.) under the `workspace/` folder
 
 
 **WebUI-URL's:**
@@ -35,3 +33,11 @@ Place your files (jupyter notebooks, etc.) under the *workspace/* folder
 - Jupyter-Notebook: [**127.0.0.1:8888**](http://127.0.0.1:8888)
 - Hadoop Resource-Manager: [**127.0.0.1:8088**](http://127.0.0.1:8088)
 
+
+## Change Log
+
+### [0.2.0](https://code.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/-/tree/v0.2.0) (2022-09-30)
+
+**Improvements**
+
+- Support for arm64 architecture added
