@@ -36,6 +36,13 @@ docker-compose up
 
 ## Change Log
 
+### [0.2.1](https://code.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/-/tree/v0.2.1) (2022-10-13)
+
+**Bugs**
+
+-  Variable values in the *hadoop-conf.env* file that contain other variables are now enclosed in single quotes to avoid interpretation by the host
+
+
 ### [0.2.0](https://code.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/-/tree/v0.2.0) (2022-09-30)
 
 **Improvements**
