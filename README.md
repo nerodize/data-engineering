@@ -9,6 +9,7 @@ Detailed installation instructions can be found [here](https://dbis.pages.dbis-p
   - [Quick Start](#quick-start)
   - [Update to the Latest Release](#update-to-the-latest-release)
   - [Change Log](#change-log)
+    - [0.3.2 (2023-12-02)](#032-2023-12-02)
     - [0.3.1 (2022-12-08)](#031-2022-12-08)
     - [0.3.0 (2022-12-08)](#030-2022-12-08)
     - [0.2.1 (2022-10-13)](#021-2022-10-13)
@@ -83,6 +84,15 @@ git checkout $(git tag | sort -V | tail -1)
 
 
 ## Change Log
+
+### [0.3.2](https://code.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/-/tree/v0.3.2) (2023-12-02)
+
+**Bugs**
+
+- Installation of *psycopg* (PostgreSQL-driver) was incomplete in the *client-node*
+
+
+
 
 ### [0.3.1](https://code.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/-/tree/v0.3.1) (2022-12-08)
 

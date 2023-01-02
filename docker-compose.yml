@@ -79,7 +79,7 @@ services:
   ## -- Client Node
   ## ------------------------------------
   client-node:
-    image: registry.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/pyspark-client-node:0.5.0-rootless
+    image: registry.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/pyspark-client-node:0.5.1-rootless
     container_name: dbis-pyspark-client-node
     hostname: pyspark-client
     restart: unless-stopped
