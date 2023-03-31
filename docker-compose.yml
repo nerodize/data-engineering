@@ -79,7 +79,7 @@ services:
   ## -- Client Node
   ## ------------------------------------
   client-node:
-    image: registry.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/pyspark-client-node:0.5.1-rootless
+    image: registry.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/pyspark-client-node:0.5.2-rootless
     container_name: dbis-pyspark-client-node
     hostname: pyspark-client
     restart: unless-stopped
@@ -97,6 +97,7 @@ services:
       --NotebookApp.open_browser="False"
       --NotebookApp.disable_check_xsrf="True"
       --TemplateExporter.extra_template_basedirs="['/home/pyspark-client/nbconvert-templates']"
+      --Exporter.preprocessors nbconvert.preprocessors.ExtractAttachmentsPreprocessor
       --LatexExporter.template_name='fernuni-latex'
       --PDFExporter.template_name='fernuni-latex'
       --ASCIIDocExporter.enabled="False"
@@ -124,4 +125,3 @@ networks:
   hadoop-cluster:
     name: dbis-hadoop-cluster-network
     driver: bridge
-
