@@ -79,7 +79,7 @@ services:
   ## -- Client Node
   ## ------------------------------------
   client-node:
-    image: registry.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/pyspark-client-node:0.5.2-rootless
+    image: registry.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/pyspark-client-node:0.6.0-rootless
     container_name: dbis-pyspark-client-node
     hostname: pyspark-client
     restart: unless-stopped
@@ -108,7 +108,9 @@ services:
       --ScriptExporter.enabled="False"
       --SlidesExporter.enabled="False"
       --WebPDFExporter.enabled="False"
-    env_file: hadoop-conf.env
+    env_file:
+      - hadoop-conf.env
+      - spark-defaults-conf.env
     volumes:
       - ./workspace:/home/pyspark-client/workspace
       # mount the docker socket for dind
@@ -125,3 +127,5 @@ networks:
   hadoop-cluster:
     name: dbis-hadoop-cluster-network
     driver: bridge
+
+

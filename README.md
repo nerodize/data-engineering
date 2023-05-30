@@ -9,6 +9,7 @@ Detailed installation instructions can be found [here](https://dbis.pages.dbis-p
   - [Quick Start](#quick-start)
   - [Update to the Latest Release](#update-to-the-latest-release)
   - [Change Log](#change-log)
+    - [0.4.0 (2023-05-30)](#040-2023-05-30)
     - [0.3.3 (2023-03-31)](#033-2023-03-31)
     - [0.3.2 (2023-12-02)](#032-2023-12-02)
     - [0.3.1 (2022-12-08)](#031-2022-12-08)
@@ -55,6 +56,12 @@ To start only the *client-node* (Jupyter-Notebook) if the Hadoop-Cluster is not 
 docker-compose up client-node
 ```
 
+To start the cluster with an alternative configuration for limited main memory:
+
+```bash
+docker-compose -f docker-compose.yml -f docker-compose-small.yml up
+```
+
 **WebUI-URL's:**
 
 - Jupyter-Notebook: [**127.0.0.1:8888**](http://127.0.0.1:8888)
@@ -85,6 +92,19 @@ git checkout $(git tag | sort -V | tail -1)
 
 
 ## Change Log
+
+### [0.4.0](https://code.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/-/tree/v0.4.0) (2023-05-30)
+
+**Improvements**
+
+- An alternative configuration is available to use the Spark cluster on machines with 8 GB of main memory.
+
+**Bugs**
+
+- The Python library *six* has been updated, making stacktraces more readable (previously there were error messages from *six* in almost every stacktrace).
+
+
+
 
 ### [0.3.3](https://code.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/-/tree/v0.3.3) (2023-03-31)
 
