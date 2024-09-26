@@ -9,6 +9,7 @@ Detailed installation instructions can be found [here](https://dbis.pages.dbis-p
   - [Quick Start](#quick-start)
   - [Update to the Latest Release](#update-to-the-latest-release)
   - [Change Log](#change-log)
+    - [0.5.0 (2024-09-26)](#050-2024-09-26)
     - [0.4.0 (2023-05-30)](#040-2023-05-30)
     - [0.3.3 (2023-03-31)](#033-2023-03-31)
     - [0.3.2 (2023-12-02)](#032-2023-12-02)
@@ -41,10 +42,10 @@ Checkout the current release
 git checkout $(git tag | sort -V | tail -1)
 ```
 
-Starting the cluster (to run in background use: `docker-compose up -d`)
+Starting the cluster 
 
-```bash
-docker-compose up
+```bash 
+./Deploy-DeDs-Rocket.sh
 ```
 
 > *NOTE:* Place your files (jupyter notebooks, etc.) under the `workspace/` folder
@@ -59,7 +60,7 @@ docker-compose up client-node
 To start the cluster with an alternative configuration for limited main memory:
 
 ```bash
-docker-compose -f docker-compose.yml -f docker-compose-small.yml up
+./Deploy-DeDs-Firework.sh
 ```
 
 **WebUI-URL's:**
@@ -92,6 +93,18 @@ git checkout $(git tag | sort -V | tail -1)
 
 
 ## Change Log
+
+### [0.5.0](https://code.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/-/tree/v0.5.0) (2024-09-26)
+
+**Improvements**
+
+- Update for OS, JDK, Phython 3, Python Packages.
+- added Deploy-DeDs-Rocket.sh and Deploy-DeDs-Firework.sh for Startup funktionality.
+- added fixuid Support to make the pyspark image with the mounted volume uid independent.
+
+**Bugs**
+
+- Removed the Handlers Patch that kept all export methods locked and moved the template to the templates folder so the pdf export funktionality works.
 
 ### [0.4.0](https://code.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/-/tree/v0.4.0) (2023-05-30)
 
