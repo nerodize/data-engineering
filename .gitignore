@@ -1,4 +1,5 @@
 **/*.html
+**/*:Zone.Identifier
 workspace/*
 !workspace/.gitkeep
 .directory
