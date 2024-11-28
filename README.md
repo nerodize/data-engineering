@@ -9,6 +9,7 @@ Detailed installation instructions can be found [here](https://dbis.pages.dbis-p
   - [Quick Start](#quick-start)
   - [Update to the Latest Release](#update-to-the-latest-release)
   - [Change Log](#change-log)
+    - [0.5.1 (2024-11-28)](#051-2024-11-28)
     - [0.5.0 (2024-09-26)](#050-2024-09-26)
     - [0.4.0 (2023-05-30)](#040-2023-05-30)
     - [0.3.3 (2023-03-31)](#033-2023-03-31)
@@ -93,6 +94,17 @@ git checkout $(git tag | sort -V | tail -1)
 
 
 ## Change Log
+
+### [0.5.1](https://code.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/-/tree/v0.5.1) (2024-11-28)
+
+**Improvements**
+
+- reestablished multi architechture Images
+- added Deploy-DeDs-Candle.sh for Single Node Startup funktionality.
+
+**Bugs** 
+
+- added different Handlers patch to restrict download and print methods
 
 ### [0.5.0](https://code.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/-/tree/v0.5.0) (2024-09-26)
 
