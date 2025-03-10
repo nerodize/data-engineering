@@ -5,7 +5,7 @@ services:
   ## -- Hadoop Edge Node
   ## ------------------------------------
   hadoop-edge-node:
-    image: registry.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/hadoop-node:0.3.2-rootless
+    image: registry.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/hadoop-node:0.3.3-rootless
     container_name: dbis-hadoop-edge-node
     hostname: hadoop-edge
     restart: unless-stopped
@@ -31,7 +31,7 @@ services:
   ## -- Hadoop Worker Node 1
   ## ------------------------------------
   hadoop-worker-node-1:
-    image: registry.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/hadoop-node:0.3.2-rootless
+    image: registry.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/hadoop-node:0.3.3-rootless
     container_name: dbis-hadoop-worker-node-1
     hostname: hadoop-worker-1
     restart: unless-stopped
@@ -55,7 +55,7 @@ services:
   ## -- Hadoop Worker Node 2
   ## ------------------------------------
   hadoop-worker-node-2:
-    image: registry.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/hadoop-node:0.3.2-rootless
+    image: registry.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/hadoop-node:0.3.3-rootless
     container_name: dbis-hadoop-worker-node-2
     hostname: hadoop-worker-2
     restart: unless-stopped
@@ -79,8 +79,9 @@ services:
   ## -- Client Node
   ## ------------------------------------
   client-node:
-    image: registry.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/pyspark-client-node:0.7.2-rootless
-    user: ${FIXUID:-${UID}}:${FIXGID:-${GID}}
+    image: registry.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/pyspark-client-node:0.7.3-rootless
+      #user: ${FIXUID:-${UID}}:${FIXGID:-${GID}}
+    user: ${UID:-1000}:${GID:-1000}
     container_name: dbis-pyspark-client-node
     hostname: pyspark-client
     restart: unless-stopped
