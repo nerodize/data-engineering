@@ -9,6 +9,7 @@ Detailed installation instructions can be found [here](https://dbis.pages.dbis-p
   - [Quick Start](#quick-start)
   - [Update to the Latest Release](#update-to-the-latest-release)
   - [Change Log](#change-log)
+    - [0.5.2 (2025-03-31)](#052-2025-03-31)
     - [0.5.1 (2024-11-28)](#051-2024-11-28)
     - [0.5.0 (2024-09-26)](#050-2024-09-26)
     - [0.4.0 (2023-05-30)](#040-2023-05-30)
@@ -94,6 +95,16 @@ git checkout $(git tag | sort -V | tail -1)
 
 
 ## Change Log
+### [0.5.2](https://code.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/-/tree/v0.5.2) (2025-03-31)
+
+**Improvements**
+
+- Updated Components
+
+**Bugs** 
+
+- Cassandra Driver stopped working 
+- Sudo Capability stopped working 
 
 ### [0.5.1](https://code.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/-/tree/v0.5.1) (2024-11-28)
 
