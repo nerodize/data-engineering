@@ -9,6 +9,7 @@ Detailed installation instructions can be found [here](https://dbis.pages.dbis-p
   - [Quick Start](#quick-start)
   - [Update to the Latest Release](#update-to-the-latest-release)
   - [Change Log](#change-log)
+    - [0.5.4 (2026-02-17)](#054-2026-02-17)
     - [0.5.3 (2025-09-29)](#053-2025-09-29)
     - [0.5.2 (2025-03-31)](#052-2025-03-31)
     - [0.5.1 (2024-11-28)](#051-2024-11-28)
@@ -96,6 +97,15 @@ git checkout $(git tag | sort -V | tail -1)
 
 
 ## Change Log
+
+### [0.5.4](https://code.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/-/tree/v0.5.4) (2026-02-17)
+
+**Improvements**
+
+- Updated Components
+
+**Bugs**
+
 ### [0.5.3](https://code.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure/-/tree/v0.5.3) (2025-09-29)
 
 **Improvements**
