@@ -1,5 +1,6 @@
 **/*.html
 **/*:Zone.Identifier
-workspace/*
+workspace/.Trash-1000
+workspace/.ipynb_checkpoints
 !workspace/.gitkeep
 .directory
