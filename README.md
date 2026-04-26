@@ -34,6 +34,12 @@ git clone https://code.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-in
 data-engineering-infrastructure.git
 ```
 
+change remote back to default
+
+```bash
+git remote set-url origin https://code.dbis-pro1.fernuni-hagen.de/pub-access/data-engineering-infrastructure.git
+```
+
 Change to the cloned directory
 
 ```bash
