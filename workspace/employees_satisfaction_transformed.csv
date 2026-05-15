@@ -1,0 +1,699 @@
+age,department,education,recruitment_type,job_level,rating,awards,certifications,salary,gender,entry_date,last_raise,satisfied,birth_year,entry_year,age_at_entry,id_valid
+28,HR,PG,Referral,5,2,1,0,86750,m,2019-02-01,0.0,1,1998,2019,21,True
+50,Technology,PG,Recruitment Agency,3,5,2,1,42419,Male,2017-01-17,0.0,0,1976,2017,41,True
+43,Technology,UG,Referral,4,1,2,0,65715,f,2012-08-27,0.0,1,1983,2012,29,True
+44,Sales,PG,On-Campus,2,3,0,0,29805,f,2017-07-25,0.0,1,1982,2017,35,True
+33,HR,UG,Recruitment Agency,2,1,5,0,29805,m,2019-05-17,0.0,1,1993,2019,26,True
+40,Purchasing,UG,Walk-in,3,3,7,1,42419,m,2004-04-22,0.02,1,1986,2004,18,True
+26,Purchasing,UG,Referral,5,5,2,0,86750,m,2019-12-10,0.0,1,2000,2019,19,True
+25,Technology,UG,Recruitment Agency,1,1,4,0,24076,Female,2017-03-18,0.0,0,2001,2017,16,True
+35,HR,PG,Referral,3,4,0,0,42419,f,2015-04-02,0.0,1,1991,2015,24,True
+45,Technology,PG,Referral,3,3,9,0,42419,f,2004-03-19,0.07,0,1981,2004,23,True
+31,Marketing,UG,Walk-in,4,4,6,0,65715,m,2009-01-24,0.0,1,1995,2009,14,True
+43,Technology,PG,Recruitment Agency,2,1,9,1,29805,Male,2016-03-10,0.0,1,1983,2016,33,True
+28,Technology,UG,On-Campus,3,4,0,0,42419,Female,2013-04-24,0.0,0,1998,2013,15,True
+48,Purchasing,PG,Referral,3,4,8,0,42419,m,2010-07-25,0.0,1,1978,2010,32,True
+52,Purchasing,PG,Recruitment Agency,5,1,7,0,86750,m,2018-02-07,0.0,1,1974,2018,44,True
+50,Purchasing,UG,Recruitment Agency,5,5,6,0,86750,m,2014-04-24,0.0,1,1976,2014,38,True
+34,Marketing,PG,On-Campus,1,4,9,0,24076,m,2014-12-10,0.0,0,1992,2014,22,True
+24,Purchasing,UG,Recruitment Agency,4,4,6,0,65715,f,2018-02-18,0.0,1,2002,2018,16,True
+54,HR,PG,On-Campus,1,5,4,0,24076,f,2014-05-07,0.0,1,1972,2014,42,True
+25,Sales,UG,Recruitment Agency,5,4,4,0,86750,m,2012-02-15,0.0,1,2001,2012,11,True
+35,HR,UG,On-Campus,2,4,4,0,29805,f,2008-01-15,0.0,1,1991,2008,17,True
+50,HR,PG,Referral,5,4,0,0,86750,m,2015-04-13,0.0,1,1976,2015,39,True
+34,Purchasing,PG,Referral,4,2,7,1,65715,m,2013-07-02,0.0,1,1992,2013,21,True
+37,Sales,UG,Recruitment Agency,5,5,0,1,86750,m,2016-03-22,0.0,1,1989,2016,27,True
+31,Sales,PG,Walk-in,4,4,3,1,65715,f,2006-09-05,0.0,1,1995,2006,11,True
+53,Sales,PG,Walk-in,4,5,8,1,65715,f,2005-10-08,0.0,1,1973,2005,32,True
+45,Marketing,UG,Walk-in,4,3,8,0,65715,m,2008-01-08,0.0,1,1981,2008,27,True
+40,Purchasing,UG,Walk-in,4,3,4,1,65715,f,2005-11-19,0.0,0,1986,2005,19,True
+33,Sales,PG,On-Campus,4,4,3,1,65715,f,2011-02-28,0.0,0,1993,2011,18,True
+38,Marketing,UG,Referral,2,5,2,0,29805,m,2008-06-03,0.0,1,1988,2008,20,True
+54,Technology,UG,On-Campus,1,5,2,1,24076,f,2006-07-24,0.0,0,1972,2006,34,True
+48,Technology,UG,Recruitment Agency,3,5,4,1,42419,m,2015-04-14,0.0,1,1978,2015,37,True
+49,Marketing,PG,On-Campus,1,2,9,0,24076,m,2011-03-06,0.0,1,1977,2011,34,True
+47,Marketing,PG,Walk-in,4,3,0,0,65715,Male,2011-11-11,0.0,1,1979,2011,32,True
+44,Purchasing,UG,Recruitment Agency,2,5,4,0,29805,Male,2019-05-04,0.0,1,1982,2019,37,True
+26,Purchasing,PG,Walk-in,5,5,5,1,86750,Female,2018-12-31,0.0,1,2000,2018,18,True
+50,Technology,UG,Walk-in,2,2,6,1,29805,m,2013-03-07,0.0,0,1976,2013,37,True
+33,Sales,PG,Referral,4,2,8,0,65715,m,2006-10-21,0.0,1,1993,2006,13,True
+46,Technology,UG,Referral,2,5,2,0,29805,f,2019-01-08,0.0,1,1980,2019,39,True
+39,Sales,UG,Walk-in,2,1,1,1,29805,f,2004-08-19,0.01,1,1987,2004,17,True
+34,Sales,PG,On-Campus,4,5,2,0,65715,m,2005-10-15,0.0,1,1992,2005,13,True
+46,Purchasing,UG,On-Campus,2,5,8,1,29805,f,2009-11-22,0.0,1,1980,2009,29,True
+50,HR,PG,Referral,3,2,6,0,42419,m,2014-02-25,0.0,0,1976,2014,38,True
+27,HR,PG,On-Campus,3,2,8,0,42419,Male,2016-01-09,0.0,1,1999,2016,17,True
+29,Marketing,UG,Recruitment Agency,2,5,1,1,29805,m,2009-01-18,0.0,1,1997,2009,12,True
+38,Purchasing,UG,On-Campus,5,5,4,0,86750,f,2004-01-16,0.04,1,1988,2004,16,True
+27,Sales,PG,Recruitment Agency,4,5,3,0,65715,m,2018-04-28,0.0,1,1999,2018,19,True
+46,HR,UG,Referral,3,2,1,0,42419,f,2014-11-09,0.0,1,1980,2014,34,True
+33,Sales,UG,Walk-in,5,5,8,1,86750,f,2010-05-14,0.0,1,1993,2010,17,True
+33,HR,UG,Referral,2,5,8,0,29805,m,2008-12-10,0.0,0,1993,2008,15,True
+37,HR,UG,Recruitment Agency,5,4,5,0,86750,Male,2005-02-24,0.0,1,1989,2005,16,True
+42,HR,UG,On-Campus,1,1,5,0,24076,f,2007-03-05,0.0,1,1984,2007,23,True
+41,Purchasing,PG,Referral,3,3,7,0,42419,Male,2016-02-15,0.0,0,1985,2016,31,True
+51,Technology,PG,Recruitment Agency,2,1,5,0,29805,Female,2016-05-07,0.0,1,1975,2016,41,True
+32,Sales,UG,Recruitment Agency,4,4,0,0,65715,f,2017-05-18,0.0,1,1994,2017,23,True
+50,Purchasing,UG,On-Campus,2,3,3,1,29805,Male,2014-04-19,0.0,1,1976,2014,38,True
+40,Purchasing,UG,On-Campus,4,5,6,1,65715,m,2008-12-25,0.0,1,1986,2008,22,True
+50,Purchasing,PG,On-Campus,2,4,1,0,29805,m,2009-06-01,0.0,1,1976,2009,33,True
+35,Purchasing,UG,On-Campus,5,5,8,1,86750,m,2008-02-05,0.0,1,1991,2008,17,True
+33,Purchasing,PG,Recruitment Agency,5,2,7,1,86750,m,2014-06-16,0.0,0,1993,2014,21,True
+37,Marketing,PG,Recruitment Agency,5,4,7,0,86750,m,2019-02-08,0.0,1,1989,2019,30,True
+53,Sales,PG,Recruitment Agency,1,1,6,1,24076,m,2020-11-26,0.0,1,1973,2020,47,True
+49,Purchasing,UG,Referral,2,4,3,1,29805,Female,2013-05-26,0.0,1,1977,2013,36,True
+52,Sales,PG,Referral,5,4,1,1,86750,m,2005-08-13,0.0,1,1974,2005,31,True
+33,Marketing,UG,On-Campus,1,2,2,1,24076,m,2008-09-19,0.0,1,1993,2008,15,True
+39,Marketing,PG,Walk-in,4,3,5,1,65715,f,2010-04-22,0.0,1,1987,2010,23,True
+39,Sales,UG,Referral,2,1,4,1,29805,m,2006-03-31,0.0,1,1987,2006,19,True
+28,HR,PG,Referral,1,4,7,1,24076,Female,2020-09-10,0.0,0,1998,2020,22,True
+56,Technology,UG,Walk-in,3,4,5,1,42419,m,2009-11-22,0.0,1,1970,2009,39,True
+27,HR,PG,Walk-in,1,3,5,0,24076,Male,2020-06-01,0.0,1,1999,2020,21,True
+30,HR,UG,Recruitment Agency,1,4,0,0,24076,f,2020-05-30,0.0,0,1996,2020,24,True
+24,HR,UG,Recruitment Agency,4,5,3,1,65715,m,2014-08-24,0.0,0,2002,2014,12,True
+38,Purchasing,UG,On-Campus,2,2,4,1,29805,m,2008-11-15,0.0,0,1988,2008,20,True
+42,Marketing,UG,Recruitment Agency,3,5,2,0,42419,Female,2013-04-03,0.0,1,1984,2013,29,True
+46,HR,PG,Referral,5,1,8,1,86750,f,2007-03-15,0.0,1,1980,2007,27,True
+34,Marketing,PG,Walk-in,5,1,0,1,86750,f,2008-10-30,0.0,1,1992,2008,16,True
+38,Sales,UG,On-Campus,1,1,5,0,24076,f,2007-03-31,0.0,1,1988,2007,19,True
+23,Technology,PG,Referral,4,1,5,0,65715,m,2016-04-20,0.0,0,2003,2016,13,True
+53,Sales,UG,Recruitment Agency,4,1,9,0,65715,m,2013-01-01,0.0,1,1973,2013,40,True
+36,Sales,UG,Walk-in,5,1,4,1,86750,m,2010-08-13,0.0,1,1990,2010,20,True
+39,Purchasing,PG,Recruitment Agency,3,2,4,1,42419,Female,2010-04-09,0.0,1,1987,2010,23,True
+35,Technology,UG,On-Campus,2,4,9,0,29805,f,2013-08-23,0.0,1,1991,2013,22,True
+40,Sales,UG,Referral,3,5,4,0,42419,m,2014-07-31,0.0,1,1986,2014,28,True
+27,Sales,PG,Referral,2,1,5,1,29805,m,2019-09-19,0.0,1,1999,2019,20,True
+52,Technology,UG,Referral,5,2,7,0,86750,m,2016-09-08,0.0,1,1974,2016,42,True
+46,Technology,UG,Recruitment Agency,2,2,1,1,29805,m,2017-02-26,0.0,0,1980,2017,37,True
+46,Sales,UG,Walk-in,4,2,5,1,65715,f,2012-07-21,0.0,1,1980,2012,32,True
+49,Technology,UG,Walk-in,1,4,0,0,24076,f,2015-11-10,0.0,1,1977,2015,38,True
+35,Sales,PG,Referral,1,5,3,0,24076,Female,2009-08-22,0.0,1,1991,2009,18,True
+33,Sales,PG,Walk-in,5,4,9,1,86750,f,2005-10-27,0.0,1,1993,2005,12,True
+35,Purchasing,PG,Recruitment Agency,4,3,2,0,65715,m,2016-02-01,0.0,0,1991,2016,25,True
+36,HR,UG,Recruitment Agency,3,2,8,0,42419,f,2008-04-22,0.0,1,1990,2008,18,True
+48,Sales,UG,On-Campus,4,3,2,0,65715,f,2008-08-31,0.0,1,1978,2008,30,True
+49,Marketing,PG,Referral,1,1,5,0,24076,f,2009-09-29,0.0,1,1977,2009,32,True
+38,HR,UG,Walk-in,1,1,0,1,24076,f,2004-08-26,0.09,1,1988,2004,16,True
+44,HR,UG,Referral,4,4,5,1,65715,f,2004-09-07,0.05,0,1982,2004,22,True
+33,HR,UG,Recruitment Agency,4,5,3,1,65715,f,2012-04-17,0.0,1,1993,2012,19,True
+54,Purchasing,UG,Walk-in,1,3,7,1,24076,f,2009-12-31,0.0,1,1972,2009,37,True
+49,Sales,PG,Referral,3,5,8,0,42419,m,2014-12-04,0.0,1,1977,2014,37,True
+32,Purchasing,PG,Referral,5,4,3,0,86750,m,2005-08-27,0.0,1,1994,2005,11,True
+41,Sales,PG,Recruitment Agency,5,1,9,1,86750,m,2017-04-02,0.0,1,1985,2017,32,True
+40,Purchasing,UG,Walk-in,4,5,9,1,65715,f,2008-04-10,0.0,1,1986,2008,22,True
+28,Purchasing,PG,On-Campus,5,5,5,0,86750,m,2019-10-02,0.0,1,1998,2019,21,True
+49,Marketing,PG,Referral,1,1,0,1,24076,f,2015-09-27,0.0,0,1977,2015,38,True
+51,Purchasing,UG,Referral,1,3,3,1,24076,Male,2014-06-15,0.0,1,1975,2014,39,True
+37,Technology,UG,Recruitment Agency,4,1,6,0,65715,m,2006-05-13,0.0,1,1989,2006,17,True
+43,Marketing,PG,Walk-in,4,5,0,1,65715,f,2007-11-18,0.0,1,1983,2007,24,True
+52,Purchasing,PG,Referral,4,3,7,0,65715,f,2018-08-18,0.0,1,1974,2018,44,True
+32,HR,PG,Referral,3,3,9,0,42419,m,2007-04-26,0.0,1,1994,2007,13,True
+27,Technology,PG,Recruitment Agency,5,1,5,1,86750,m,2012-02-17,0.0,1,1999,2012,13,True
+48,Technology,UG,Recruitment Agency,4,5,4,0,65715,m,2014-07-18,0.0,1,1978,2014,36,True
+51,Technology,PG,Walk-in,2,4,9,1,29805,m,2007-01-24,0.0,1,1975,2007,32,True
+37,Marketing,PG,On-Campus,4,5,8,0,65715,Male,2009-09-22,0.0,0,1989,2009,20,True
+32,Purchasing,UG,Referral,1,2,1,1,24076,Female,2018-11-29,0.0,0,1994,2018,24,True
+50,Purchasing,PG,Walk-in,5,4,4,1,86750,f,2008-09-17,0.0,1,1976,2008,32,True
+37,HR,UG,Referral,4,3,5,1,65715,Female,2009-10-07,0.0,0,1989,2009,20,True
+25,HR,UG,Referral,2,4,6,0,29805,Female,2019-11-28,0.0,0,2001,2019,18,True
+45,Technology,UG,On-Campus,5,2,4,0,86750,m,2020-10-18,0.0,1,1981,2020,39,True
+28,HR,PG,Recruitment Agency,1,3,8,1,24076,Female,2014-11-16,0.0,1,1998,2014,16,True
+36,Marketing,PG,Referral,3,4,0,0,42419,f,2009-03-05,0.0,0,1990,2009,19,True
+40,Purchasing,UG,Recruitment Agency,5,3,6,1,86750,Female,2016-07-31,0.0,1,1986,2016,30,True
+50,Technology,PG,Walk-in,5,3,9,1,86750,Male,2012-03-08,0.0,1,1976,2012,36,True
+31,HR,PG,Referral,3,2,6,0,42419,m,2014-11-07,0.0,1,1995,2014,19,True
+39,Marketing,UG,Recruitment Agency,5,2,3,1,86750,m,2020-01-10,0.0,0,1987,2020,33,True
+51,Marketing,UG,Recruitment Agency,1,5,8,0,24076,m,2013-06-15,0.0,1,1975,2013,38,True
+35,HR,PG,Recruitment Agency,1,2,4,1,24076,f,2015-01-08,0.0,1,1991,2015,24,True
+49,Purchasing,UG,Recruitment Agency,3,4,3,0,42419,Female,2006-02-08,0.0,1,1977,2006,29,True
+37,HR,PG,Recruitment Agency,2,1,6,1,29805,Female,2009-12-14,0.0,0,1989,2009,20,True
+52,Technology,PG,On-Campus,2,1,3,1,29805,m,2018-09-10,0.0,1,1974,2018,44,True
+39,Marketing,PG,Recruitment Agency,5,2,8,1,86750,f,2015-03-12,0.0,1,1987,2015,28,True
+35,HR,UG,Recruitment Agency,2,2,7,1,29805,m,2018-09-15,0.0,1,1991,2018,27,True
+54,Purchasing,UG,Walk-in,3,3,0,0,42419,m,2004-07-13,0.05,0,1972,2004,32,True
+38,Purchasing,UG,On-Campus,3,1,6,1,42419,m,2009-11-01,0.0,1,1988,2009,21,True
+44,HR,UG,Referral,4,4,8,0,65715,Male,2004-02-24,0.01,1,1982,2004,22,True
+36,Purchasing,PG,Walk-in,1,4,7,1,24076,m,2008-11-13,0.0,1,1990,2008,18,True
+27,Purchasing,PG,Walk-in,2,1,7,0,29805,f,2013-01-21,0.0,1,1999,2013,14,True
+27,Marketing,UG,Referral,5,1,5,1,86750,f,2014-04-02,0.0,1,1999,2014,15,True
+31,Purchasing,PG,Referral,1,1,3,1,24076,m,2018-12-08,0.0,1,1995,2018,23,True
+39,Purchasing,PG,Walk-in,3,2,7,1,42419,Male,2010-04-14,0.0,0,1987,2010,23,True
+35,Purchasing,PG,On-Campus,2,2,2,0,29805,Male,2017-03-21,0.0,0,1991,2017,26,True
+34,Purchasing,UG,Walk-in,4,2,8,0,65715,m,2006-03-10,0.0,0,1992,2006,14,True
+35,Technology,UG,Walk-in,4,5,1,0,65715,f,2007-09-06,0.0,1,1991,2007,16,True
+44,Technology,UG,Referral,5,4,1,0,86750,m,2016-02-24,0.0,1,1982,2016,34,True
+43,Marketing,PG,On-Campus,4,4,6,1,65715,m,2013-05-14,0.0,1,1983,2013,30,True
+49,HR,UG,Referral,2,2,9,1,29805,m,2020-10-10,0.0,0,1977,2020,43,True
+45,Purchasing,UG,On-Campus,2,2,3,0,29805,f,2018-05-30,0.0,0,1981,2018,37,True
+41,HR,UG,Referral,4,5,9,0,65715,f,2019-03-28,0.0,1,1985,2019,34,True
+38,HR,UG,Walk-in,2,5,7,0,29805,m,2004-10-30,0.08,1,1988,2004,16,True
+32,Marketing,UG,Referral,5,4,8,1,86750,m,2010-02-05,0.0,0,1994,2010,16,True
+24,Purchasing,UG,Referral,1,2,6,0,24076,Male,2016-12-26,0.0,1,2002,2016,14,True
+54,Purchasing,PG,Walk-in,5,3,4,0,86750,m,2004-07-15,0.05,1,1972,2004,32,True
+35,Sales,PG,On-Campus,5,2,7,1,86750,m,2006-02-20,0.0,1,1991,2006,15,True
+41,HR,UG,Recruitment Agency,2,1,3,1,29805,f,2011-03-27,0.0,1,1985,2011,26,True
+48,HR,UG,Walk-in,1,2,1,0,24076,Male,2012-10-02,0.0,0,1978,2012,34,True
+39,Technology,PG,Walk-in,2,1,5,1,29805,m,2014-05-29,0.0,0,1987,2014,27,True
+43,Sales,PG,On-Campus,3,1,8,0,42419,f,2019-08-22,0.0,0,1983,2019,36,True
+39,Technology,UG,Walk-in,2,3,0,1,29805,f,2004-06-20,0.04,1,1987,2004,17,True
+53,Technology,UG,On-Campus,2,4,9,0,29805,m,2010-08-25,0.0,1,1973,2010,37,True
+34,Technology,UG,Referral,2,2,6,0,29805,f,2006-08-10,0.0,1,1992,2006,14,True
+43,Marketing,UG,Referral,1,1,9,0,24076,m,2018-03-13,0.0,0,1983,2018,35,True
+43,Marketing,PG,On-Campus,2,2,8,0,29805,f,2004-01-20,0.1,1,1983,2004,21,True
+33,Technology,UG,Referral,1,4,9,1,24076,f,2008-12-17,0.0,1,1993,2008,15,True
+29,Sales,UG,Walk-in,4,4,8,1,65715,f,2016-04-06,0.0,1,1997,2016,19,True
+26,HR,UG,Referral,3,5,9,1,42419,m,2018-06-15,0.0,1,2000,2018,18,True
+41,Sales,UG,Referral,1,4,2,1,24076,Female,2012-02-07,0.0,0,1985,2012,27,True
+23,Purchasing,PG,Referral,4,3,4,0,65715,m,2018-04-14,0.0,1,2003,2018,15,True
+50,Marketing,PG,Recruitment Agency,1,1,7,0,24076,m,2008-10-31,0.0,1,1976,2008,32,True
+53,HR,PG,Recruitment Agency,1,5,7,1,24076,m,2018-07-10,0.0,1,1973,2018,45,True
+46,HR,UG,Referral,3,3,3,1,42419,f,2011-02-18,0.0,1,1980,2011,31,True
+51,Purchasing,UG,Walk-in,5,2,0,1,86750,f,2008-10-14,0.0,1,1975,2008,33,True
+35,Purchasing,PG,Walk-in,5,1,0,1,86750,m,2010-03-10,0.0,0,1991,2010,19,True
+35,Technology,UG,Recruitment Agency,1,4,3,1,24076,f,2011-03-24,0.0,1,1991,2011,20,True
+37,Marketing,UG,On-Campus,2,1,5,0,29805,m,2007-06-22,0.0,1,1989,2007,18,True
+24,Marketing,PG,On-Campus,4,2,7,0,65715,f,2018-06-03,0.0,0,2002,2018,16,True
+33,Sales,PG,Walk-in,2,5,5,0,29805,m,2013-03-06,0.0,1,1993,2013,20,True
+36,Technology,PG,Referral,2,5,8,1,29805,f,2005-10-02,0.0,1,1990,2005,15,True
+41,Technology,PG,Recruitment Agency,1,5,8,1,24076,m,2008-11-17,0.0,1,1985,2008,23,True
+51,Technology,UG,Referral,1,4,1,1,24076,Male,2005-12-17,0.0,1,1975,2005,30,True
+39,Technology,UG,Recruitment Agency,1,3,9,1,24076,m,2015-09-11,0.0,1,1987,2015,28,True
+35,Marketing,PG,Walk-in,1,3,0,0,24076,m,2009-11-28,0.0,0,1991,2009,18,True
+50,Marketing,UG,On-Campus,5,1,1,0,86750,m,2007-12-17,0.0,1,1976,2007,31,True
+40,Technology,PG,Recruitment Agency,1,4,4,1,24076,Male,2016-05-03,0.0,1,1986,2016,30,True
+30,Sales,PG,Recruitment Agency,5,5,3,0,86750,Female,2008-01-02,0.0,1,1996,2008,12,True
+44,HR,UG,On-Campus,5,4,3,0,86750,m,2020-03-19,0.0,0,1982,2020,38,True
+47,HR,PG,Walk-in,1,2,8,1,24076,f,2014-07-05,0.0,0,1979,2014,35,True
+46,Sales,UG,Recruitment Agency,3,2,7,1,42419,Female,2017-03-10,0.0,1,1980,2017,37,True
+48,Technology,UG,Recruitment Agency,4,5,5,1,65715,f,2019-01-05,0.0,1,1978,2019,41,True
+41,Marketing,UG,Referral,2,5,0,1,29805,f,2014-04-07,0.0,1,1985,2014,29,True
+27,HR,UG,On-Campus,5,4,1,1,86750,m,2018-01-11,0.0,1,1999,2018,19,True
+39,Purchasing,PG,Referral,4,3,5,1,65715,m,2007-12-25,0.0,1,1987,2007,20,True
+43,Purchasing,UG,Recruitment Agency,3,2,1,0,42419,Male,2009-01-21,0.0,1,1983,2009,26,True
+30,Sales,PG,Recruitment Agency,4,3,9,0,65715,Male,2015-08-14,0.0,1,1996,2015,19,True
+50,Technology,PG,Walk-in,2,4,4,1,29805,f,2007-12-15,0.0,1,1976,2007,31,True
+27,HR,PG,Recruitment Agency,5,5,4,0,86750,m,2012-06-17,0.0,0,1999,2012,13,True
+39,Technology,PG,Referral,1,3,5,1,24076,m,2014-10-23,0.0,1,1987,2014,27,True
+37,HR,UG,On-Campus,3,5,5,1,42419,f,2005-06-25,0.0,1,1989,2005,16,True
+36,Sales,UG,Referral,5,5,5,1,86750,Male,2006-08-27,0.0,0,1990,2006,16,True
+44,Sales,PG,On-Campus,3,1,1,1,42419,Female,2004-11-13,0.0,1,1982,2004,22,True
+41,Purchasing,PG,Walk-in,1,3,9,0,24076,f,2005-03-12,0.0,1,1985,2005,20,True
+53,Technology,UG,Walk-in,1,3,2,1,24076,f,2013-02-18,0.0,1,1973,2013,40,True
+54,Purchasing,PG,On-Campus,5,5,5,0,86750,m,2014-08-22,0.0,0,1972,2014,42,True
+49,Technology,UG,On-Campus,1,4,7,1,24076,m,2019-05-01,0.0,1,1977,2019,42,True
+43,Purchasing,PG,Recruitment Agency,4,1,0,1,65715,Male,2004-10-30,0.01,0,1983,2004,21,True
+24,Marketing,UG,On-Campus,2,5,0,1,29805,f,2017-11-06,0.0,1,2002,2017,15,True
+33,Marketing,PG,On-Campus,5,2,1,0,86750,m,2018-01-20,0.0,0,1993,2018,25,True
+44,Marketing,PG,Referral,3,2,5,1,42419,m,2019-10-13,0.0,1,1982,2019,37,True
+35,Marketing,UG,Referral,4,1,8,1,65715,f,2005-04-19,0.0,1,1991,2005,14,True
+37,HR,PG,Walk-in,5,4,3,1,86750,m,2013-01-31,0.0,1,1989,2013,24,True
+34,Marketing,PG,Referral,1,5,2,0,24076,m,2006-02-11,0.0,0,1992,2006,14,True
+44,Sales,UG,Walk-in,1,3,7,0,24076,f,2016-12-28,0.0,1,1982,2016,34,True
+43,Sales,PG,On-Campus,1,1,9,0,24076,f,2018-02-18,0.0,0,1983,2018,35,True
+44,HR,UG,On-Campus,1,4,8,1,24076,f,2013-05-11,0.0,1,1982,2013,31,True
+33,Marketing,UG,Walk-in,3,3,4,0,42419,m,2011-08-28,0.0,1,1993,2011,18,True
+29,Marketing,PG,Recruitment Agency,4,2,8,1,65715,f,2014-01-01,0.0,1,1997,2014,17,True
+27,Purchasing,PG,On-Campus,3,3,2,0,42419,m,2018-12-11,0.0,1,1999,2018,19,True
+39,Technology,PG,Referral,3,1,6,1,42419,f,2019-10-04,0.0,0,1987,2019,32,True
+46,Purchasing,PG,Recruitment Agency,2,2,6,0,29805,f,2011-10-27,0.0,1,1980,2011,31,True
+42,Technology,PG,Walk-in,2,5,5,1,29805,Female,2009-04-14,0.0,1,1984,2009,25,True
+31,Marketing,PG,Recruitment Agency,1,3,5,1,24076,f,2018-07-27,0.0,0,1995,2018,23,True
+36,Marketing,UG,On-Campus,3,3,1,0,42419,f,2013-09-25,0.0,1,1990,2013,23,True
+48,Purchasing,PG,Recruitment Agency,5,2,9,1,86750,m,2020-05-14,0.0,1,1978,2020,42,True
+34,Purchasing,UG,Walk-in,2,1,5,1,29805,m,2005-03-15,0.0,1,1992,2005,13,True
+28,Technology,PG,On-Campus,2,5,3,0,29805,m,2012-07-30,0.0,0,1998,2012,14,True
+39,Sales,PG,On-Campus,4,1,2,0,65715,m,2016-09-30,0.0,1,1987,2016,29,True
+41,Technology,UG,Referral,5,4,1,1,86750,Male,2017-06-20,0.0,1,1985,2017,32,True
+41,Purchasing,PG,On-Campus,5,4,0,0,86750,m,2013-10-09,0.0,0,1985,2013,28,True
+48,Purchasing,PG,Walk-in,2,2,4,1,29805,Female,2010-02-11,0.0,0,1978,2010,32,True
+38,HR,UG,On-Campus,1,2,1,1,24076,f,2019-04-11,0.0,0,1988,2019,31,True
+34,Purchasing,PG,Walk-in,4,2,1,0,65715,f,2009-04-29,0.0,1,1992,2009,17,True
+34,HR,PG,Walk-in,5,4,6,0,86750,f,2015-12-30,0.0,1,1992,2015,23,True
+42,Sales,PG,Recruitment Agency,2,1,7,0,29805,f,2015-02-26,0.0,1,1984,2015,31,True
+55,Technology,UG,Referral,5,1,9,0,86750,f,2010-05-02,0.0,1,1971,2010,39,True
+38,Technology,PG,On-Campus,4,2,7,1,65715,m,2007-08-20,0.0,1,1988,2007,19,True
+53,HR,PG,Walk-in,4,5,3,1,65715,f,2004-06-01,0.09,1,1973,2004,31,True
+45,Technology,PG,Referral,3,3,0,0,42419,m,2020-04-06,0.0,1,1981,2020,39,True
+48,Purchasing,PG,Walk-in,2,4,6,0,29805,m,2011-02-11,0.0,1,1978,2011,33,True
+26,Marketing,UG,Referral,4,3,0,1,65715,f,2011-06-25,0.0,1,2000,2011,11,True
+38,HR,UG,On-Campus,3,3,3,1,42419,m,2004-04-19,0.04,1,1988,2004,16,True
+33,Technology,PG,Referral,3,3,7,1,42419,Male,2008-10-31,0.0,0,1993,2008,15,True
+23,HR,PG,Recruitment Agency,5,5,1,1,86750,Male,2019-09-01,0.0,1,2003,2019,16,True
+52,HR,UG,Referral,5,2,5,0,86750,Male,2014-01-18,0.0,0,1974,2014,40,True
+46,Marketing,UG,Recruitment Agency,3,4,5,1,42419,m,2009-05-25,0.0,0,1980,2009,29,True
+45,Purchasing,PG,Recruitment Agency,5,5,8,1,86750,m,2015-10-20,0.0,1,1981,2015,34,True
+37,HR,UG,Recruitment Agency,4,4,4,0,65715,Male,2019-01-08,0.0,1,1989,2019,30,True
+49,Technology,PG,Walk-in,1,4,9,1,24076,f,2007-06-12,0.0,1,1977,2007,30,True
+33,Sales,UG,On-Campus,4,2,3,1,65715,Male,2014-02-03,0.0,1,1993,2014,21,True
+54,HR,UG,Walk-in,3,3,4,0,42419,Male,2007-08-14,0.0,0,1972,2007,35,True
+47,HR,UG,Referral,3,2,9,0,42419,Female,2012-01-20,0.0,1,1979,2012,33,True
+41,Marketing,UG,Walk-in,4,5,4,0,65715,m,2009-09-09,0.0,1,1985,2009,24,True
+40,Purchasing,PG,On-Campus,5,5,7,1,86750,m,2007-11-26,0.0,1,1986,2007,21,True
+39,Sales,UG,On-Campus,5,5,9,1,86750,Female,2010-07-04,0.0,1,1987,2010,23,True
+41,Technology,UG,Walk-in,3,2,7,0,42419,m,2013-03-23,0.0,1,1985,2013,28,True
+43,Sales,PG,On-Campus,2,4,1,0,29805,m,2014-07-30,0.0,1,1983,2014,31,True
+36,Technology,UG,Referral,5,4,6,1,86750,f,2006-02-07,0.0,1,1990,2006,16,True
+49,Purchasing,UG,Walk-in,4,1,7,0,65715,Male,2010-11-14,0.0,0,1977,2010,33,True
+40,Technology,PG,Walk-in,5,5,5,0,86750,f,2009-10-23,0.0,1,1986,2009,23,True
+50,Marketing,UG,Recruitment Agency,4,4,4,0,65715,f,2014-12-25,0.0,0,1976,2014,38,True
+41,Marketing,PG,Recruitment Agency,3,1,8,1,42419,m,2006-07-14,0.0,0,1985,2006,21,True
+37,Marketing,PG,On-Campus,5,4,2,1,86750,f,2016-12-03,0.0,0,1989,2016,27,True
+53,Marketing,PG,Recruitment Agency,4,5,9,1,65715,m,2018-04-15,0.0,0,1973,2018,45,True
+37,Sales,PG,Walk-in,3,3,3,1,42419,m,2015-06-14,0.0,1,1989,2015,26,True
+36,Purchasing,UG,Referral,2,5,8,1,29805,f,2010-11-13,0.0,0,1990,2010,20,True
+29,Technology,PG,On-Campus,4,2,5,1,65715,Female,2014-10-14,0.0,0,1997,2014,17,True
+35,Technology,UG,Walk-in,2,4,7,0,29805,f,2010-01-21,0.0,1,1991,2010,19,True
+25,Marketing,UG,On-Campus,2,4,6,1,29805,f,2013-10-09,0.0,0,2001,2013,12,True
+38,Marketing,UG,Referral,1,2,1,1,24076,f,2007-05-05,0.0,1,1988,2007,19,True
+53,HR,UG,Referral,5,2,2,0,86750,m,2008-11-04,0.0,1,1973,2008,35,True
+31,Purchasing,UG,Referral,4,3,0,1,65715,m,2018-07-28,0.0,1,1995,2018,23,True
+30,Sales,UG,On-Campus,2,4,8,1,29805,Female,2009-02-27,0.0,1,1996,2009,13,True
+42,Technology,UG,On-Campus,1,4,6,0,24076,Female,2007-10-12,0.0,0,1984,2007,23,True
+35,HR,UG,Referral,3,3,0,0,42419,Female,2005-05-29,0.0,1,1991,2005,14,True
+39,HR,UG,Recruitment Agency,4,1,2,0,65715,Male,2016-12-20,0.0,0,1987,2016,29,True
+39,Technology,UG,On-Campus,2,3,3,1,29805,f,2004-04-13,0.08,1,1987,2004,17,True
+39,Sales,PG,Recruitment Agency,5,5,3,0,86750,f,2014-01-19,0.0,1,1987,2014,27,True
+22,HR,PG,Recruitment Agency,1,4,4,1,24076,f,2016-07-06,0.0,1,2004,2016,12,True
+54,HR,PG,On-Campus,2,2,2,1,29805,f,2009-10-08,0.0,1,1972,2009,37,True
+30,Purchasing,UG,Referral,5,5,2,1,86750,f,2017-05-16,0.0,1,1996,2017,21,True
+41,Sales,PG,Referral,2,4,0,1,29805,f,2007-11-14,0.0,1,1985,2007,22,True
+53,HR,PG,Recruitment Agency,2,3,6,0,29805,Female,2015-10-22,0.0,1,1973,2015,42,True
+28,Sales,PG,Referral,4,5,9,0,65715,m,2012-07-29,0.0,0,1998,2012,14,True
+25,Technology,UG,Walk-in,4,4,0,1,65715,m,2012-05-07,0.0,0,2001,2012,11,True
+49,Marketing,UG,Recruitment Agency,1,2,1,0,24076,m,2020-12-16,0.0,1,1977,2020,43,True
+27,HR,UG,Referral,4,1,3,1,65715,f,2015-04-07,0.0,1,1999,2015,16,True
+35,Purchasing,UG,Referral,5,2,3,1,86750,m,2016-03-09,0.0,1,1991,2016,25,True
+37,Technology,PG,Recruitment Agency,2,4,4,1,29805,f,2013-02-03,0.0,1,1989,2013,24,True
+36,Sales,PG,On-Campus,3,1,1,0,42419,f,2007-08-10,0.0,1,1990,2007,17,True
+51,Technology,PG,Walk-in,5,3,3,1,86750,m,2011-10-02,0.0,1,1975,2011,36,True
+53,HR,PG,On-Campus,5,4,0,1,86750,f,2007-08-28,0.0,1,1973,2007,34,True
+45,Sales,UG,On-Campus,4,3,1,0,65715,m,2005-08-21,0.0,1,1981,2005,24,True
+38,Marketing,UG,Walk-in,1,3,0,0,24076,m,2007-08-16,0.0,1,1988,2007,19,True
+40,Technology,UG,Walk-in,2,1,9,0,29805,Female,2006-05-01,0.0,0,1986,2006,20,True
+54,HR,PG,Recruitment Agency,1,4,9,0,24076,m,2009-11-25,0.0,0,1972,2009,37,True
+44,Purchasing,UG,Referral,2,5,3,1,29805,m,2008-04-22,0.0,1,1982,2008,26,True
+51,Sales,UG,Recruitment Agency,2,1,3,0,29805,f,2009-08-06,0.0,1,1975,2009,34,True
+44,Technology,PG,Referral,1,1,6,1,24076,f,2011-10-22,0.0,1,1982,2011,29,True
+33,Technology,PG,Referral,5,4,9,0,86750,m,2015-07-14,0.0,0,1993,2015,22,True
+25,Marketing,UG,Recruitment Agency,2,4,8,0,29805,f,2014-03-20,0.0,1,2001,2014,13,True
+44,Marketing,UG,Referral,1,3,8,0,24076,m,2016-04-12,0.0,0,1982,2016,34,True
+32,Purchasing,UG,On-Campus,2,4,4,0,29805,m,2006-09-11,0.0,1,1994,2006,12,True
+32,Purchasing,UG,Recruitment Agency,3,3,9,0,42419,f,2019-03-27,0.0,1,1994,2019,25,True
+54,HR,UG,Recruitment Agency,5,1,0,0,86750,f,2010-07-14,0.0,1,1972,2010,38,True
+52,HR,UG,On-Campus,4,2,0,1,65715,f,2012-12-03,0.0,1,1974,2012,38,True
+43,Purchasing,PG,Referral,2,5,5,0,29805,f,2015-10-13,0.0,1,1983,2015,32,True
+38,Purchasing,PG,Walk-in,3,1,1,0,42419,Male,2015-09-19,0.0,1,1988,2015,27,True
+34,Sales,PG,Walk-in,4,4,7,0,65715,f,2012-12-27,0.0,0,1992,2012,20,True
+24,Marketing,UG,On-Campus,4,5,8,0,65715,m,2017-07-03,0.0,1,2002,2017,15,True
+41,HR,PG,Referral,2,2,3,1,29805,f,2004-07-05,0.05,1,1985,2004,19,True
+46,Marketing,UG,Walk-in,1,2,4,0,24076,m,2004-06-08,0.01,1,1980,2004,24,True
+35,Marketing,UG,On-Campus,2,3,7,0,29805,f,2008-01-31,0.0,1,1991,2008,17,True
+46,Purchasing,PG,Recruitment Agency,3,5,2,0,42419,m,2011-04-23,0.0,1,1980,2011,31,True
+52,Sales,UG,Recruitment Agency,4,3,4,0,65715,m,2010-09-17,0.0,1,1974,2010,36,True
+47,Technology,UG,On-Campus,4,1,2,1,65715,Male,2014-12-09,0.0,1,1979,2014,35,True
+52,Sales,PG,On-Campus,1,5,9,0,24076,Female,2013-02-09,0.0,1,1974,2013,39,True
+37,Sales,PG,On-Campus,2,1,2,1,29805,f,2015-01-03,0.0,0,1989,2015,26,True
+35,Marketing,PG,On-Campus,5,3,2,0,86750,f,2009-06-10,0.0,1,1991,2009,18,True
+41,Purchasing,UG,Referral,1,5,6,1,24076,m,2015-12-02,0.0,0,1985,2015,30,True
+40,HR,PG,Referral,3,3,6,1,42419,m,2005-03-30,0.0,1,1986,2005,19,True
+30,Marketing,PG,Recruitment Agency,4,5,6,0,65715,m,2013-03-17,0.0,0,1996,2013,17,True
+48,HR,UG,Referral,2,3,9,0,29805,f,2010-02-27,0.0,0,1978,2010,32,True
+39,Technology,PG,Referral,1,2,7,1,24076,f,2010-11-12,0.0,1,1987,2010,23,True
+30,Marketing,PG,Referral,5,3,4,1,86750,f,2012-02-05,0.0,0,1996,2012,16,True
+29,Technology,PG,Recruitment Agency,1,4,4,0,24076,m,2020-10-27,0.0,0,1997,2020,23,True
+52,Marketing,UG,Walk-in,5,3,3,1,86750,Male,2005-12-23,0.0,1,1974,2005,31,True
+29,Purchasing,UG,On-Campus,3,5,6,1,42419,f,2012-09-28,0.0,1,1997,2012,15,True
+25,Sales,UG,Recruitment Agency,4,5,9,1,65715,f,2015-06-13,0.0,1,2001,2015,14,True
+33,Purchasing,UG,Recruitment Agency,3,5,3,0,42419,f,2007-10-23,0.0,1,1993,2007,14,True
+36,Technology,PG,Referral,2,4,1,1,29805,f,2007-05-29,0.0,1,1990,2007,17,True
+47,Sales,UG,Walk-in,1,1,3,1,24076,m,2017-09-10,0.0,1,1979,2017,38,True
+37,Marketing,UG,Walk-in,5,5,7,1,86750,m,2009-05-21,0.0,1,1989,2009,20,True
+33,Sales,PG,Referral,5,2,8,0,86750,f,2007-08-14,0.0,1,1993,2007,14,True
+37,HR,PG,Recruitment Agency,1,5,2,0,24076,m,2019-09-07,0.0,1,1989,2019,30,True
+27,Sales,PG,Referral,1,4,6,1,24076,m,2019-04-28,0.0,1,1999,2019,20,True
+35,HR,UG,On-Campus,2,2,8,0,29805,m,2015-11-07,0.0,1,1991,2015,24,True
+30,Sales,UG,Recruitment Agency,3,4,3,1,42419,m,2019-09-01,0.0,1,1996,2019,23,True
+30,HR,UG,Referral,5,2,9,0,86750,Female,2018-12-24,0.0,0,1996,2018,22,True
+27,Technology,PG,Referral,2,3,2,0,29805,f,2011-05-25,0.0,1,1999,2011,12,True
+50,Purchasing,PG,On-Campus,3,1,4,1,42419,f,2017-05-26,0.0,1,1976,2017,41,True
+54,Marketing,UG,Referral,2,1,0,0,29805,m,2007-09-01,0.0,1,1972,2007,35,True
+31,Purchasing,PG,Walk-in,5,4,2,0,86750,f,2006-02-09,0.0,1,1995,2006,11,True
+53,Purchasing,PG,Recruitment Agency,1,1,7,0,24076,f,2013-05-07,0.0,1,1973,2013,40,True
+23,Marketing,PG,On-Campus,1,4,7,1,24076,m,2019-01-20,0.0,1,2003,2019,16,True
+26,Marketing,UG,Referral,3,5,3,0,42419,f,2020-11-09,0.0,1,2000,2020,20,True
+25,HR,PG,On-Campus,4,4,1,0,65715,m,2014-01-20,0.0,1,2001,2014,13,True
+34,Technology,PG,Walk-in,3,1,7,1,42419,f,2004-12-03,0.0,0,1992,2004,12,True
+53,Technology,UG,Referral,4,4,7,0,65715,f,2005-10-07,0.0,1,1973,2005,32,True
+40,Purchasing,UG,Walk-in,2,1,9,0,29805,m,2006-02-04,0.0,0,1986,2006,20,True
+45,Technology,PG,Recruitment Agency,2,4,3,0,29805,m,2016-11-16,0.0,1,1981,2016,35,True
+31,Sales,PG,Recruitment Agency,5,5,2,0,86750,f,2007-11-13,0.0,1,1995,2007,12,True
+34,Technology,UG,Referral,4,4,1,0,65715,f,2012-08-27,0.0,1,1992,2012,20,True
+36,Purchasing,UG,Recruitment Agency,5,2,8,1,86750,Female,2017-12-31,0.0,1,1990,2017,27,True
+36,Technology,PG,Referral,1,4,0,1,24076,f,2016-12-08,0.0,1,1990,2016,26,True
+54,Sales,PG,On-Campus,4,3,6,0,65715,m,2010-05-02,0.0,0,1972,2010,38,True
+36,HR,PG,On-Campus,3,4,4,0,42419,m,2007-08-03,0.0,0,1990,2007,17,True
+52,Purchasing,PG,Referral,1,2,7,0,24076,f,2005-09-16,0.0,1,1974,2005,31,True
+53,HR,UG,On-Campus,1,5,3,1,24076,m,2020-12-04,0.0,0,1973,2020,47,True
+28,HR,PG,Recruitment Agency,3,1,6,1,42419,f,2020-04-15,0.0,1,1998,2020,22,True
+33,HR,PG,Walk-in,1,5,4,0,24076,Male,2005-02-12,0.0,1,1993,2005,12,True
+35,Marketing,UG,Walk-in,4,4,4,0,65715,f,2009-03-22,0.0,1,1991,2009,18,True
+40,Marketing,PG,Walk-in,5,1,8,1,86750,m,2004-01-20,0.08,0,1986,2004,18,True
+25,HR,UG,On-Campus,1,4,8,0,24076,f,2020-11-16,0.0,1,2001,2020,19,True
+36,Purchasing,PG,Walk-in,4,4,8,1,65715,f,2009-11-12,0.0,0,1990,2009,19,True
+50,Sales,PG,Recruitment Agency,2,3,5,1,29805,f,2011-03-04,0.0,1,1976,2011,35,True
+35,Sales,UG,Recruitment Agency,4,4,5,0,65715,Male,2008-10-28,0.0,1,1991,2008,17,True
+35,Technology,UG,Recruitment Agency,5,5,4,1,86750,m,2020-05-30,0.0,0,1991,2020,29,True
+54,Purchasing,PG,Referral,4,2,8,0,65715,Male,2005-06-25,0.0,0,1972,2005,33,True
+34,Marketing,PG,Walk-in,3,3,9,0,42419,Male,2011-03-29,0.0,1,1992,2011,19,True
+35,HR,PG,Recruitment Agency,5,1,7,0,86750,m,2012-05-23,0.0,1,1991,2012,21,True
+51,Technology,UG,On-Campus,2,1,6,0,29805,m,2020-02-21,0.0,1,1975,2020,45,True
+41,Sales,PG,Walk-in,3,4,6,0,42419,m,2008-11-06,0.0,1,1985,2008,23,True
+49,Marketing,UG,Referral,4,2,5,0,65715,m,2019-09-01,0.0,1,1977,2019,42,True
+28,Marketing,UG,Recruitment Agency,5,1,4,1,86750,m,2013-11-14,0.0,0,1998,2013,15,True
+38,HR,PG,Recruitment Agency,2,3,3,1,29805,f,2014-02-18,0.0,1,1988,2014,26,True
+34,Purchasing,UG,Recruitment Agency,3,2,2,1,42419,m,2011-01-03,0.0,1,1992,2011,19,True
+40,Purchasing,PG,Referral,2,3,2,1,29805,m,2004-01-22,0.02,1,1986,2004,18,True
+39,Marketing,PG,Walk-in,2,4,5,0,29805,Female,2005-10-15,0.0,1,1987,2005,18,True
+45,HR,PG,Referral,2,5,3,1,29805,m,2014-05-17,0.0,0,1981,2014,33,True
+34,Purchasing,PG,Walk-in,1,2,5,1,24076,Female,2008-11-01,0.0,1,1992,2008,16,True
+32,Sales,PG,On-Campus,3,2,2,1,42419,m,2014-05-28,0.0,1,1994,2014,20,True
+50,Marketing,UG,Walk-in,2,4,3,0,29805,m,2016-12-31,0.0,1,1976,2016,40,True
+38,Purchasing,UG,Referral,4,1,8,1,65715,f,2017-08-09,0.0,1,1988,2017,29,True
+38,Purchasing,PG,Walk-in,4,5,4,0,65715,f,2006-06-01,0.0,1,1988,2006,18,True
+50,Purchasing,PG,Recruitment Agency,2,2,6,1,29805,Female,2015-03-01,0.0,0,1976,2015,39,True
+34,Marketing,UG,Referral,4,5,9,0,65715,f,2012-07-04,0.0,1,1992,2012,20,True
+24,Marketing,UG,On-Campus,5,2,1,0,86750,Female,2016-10-28,0.0,1,2002,2016,14,True
+48,Technology,UG,Referral,5,5,4,1,86750,m,2004-01-05,0.07,1,1978,2004,26,True
+35,Sales,UG,On-Campus,5,3,8,0,86750,m,2016-10-14,0.0,1,1991,2016,25,True
+46,HR,PG,Referral,1,1,2,0,24076,f,2020-04-11,0.0,1,1980,2020,40,True
+39,Purchasing,PG,Walk-in,2,5,8,1,29805,Female,2004-04-17,0.02,1,1987,2004,17,True
+53,Technology,UG,Recruitment Agency,1,1,5,1,24076,m,2007-06-01,0.0,0,1973,2007,34,True
+50,HR,PG,Walk-in,4,3,3,1,65715,f,2016-05-16,0.0,1,1976,2016,40,True
+24,Technology,UG,Referral,1,3,6,0,24076,m,2016-10-24,0.0,1,2002,2016,14,True
+29,Marketing,PG,Recruitment Agency,4,5,7,0,65715,f,2020-04-05,0.0,1,1997,2020,23,True
+35,Purchasing,UG,Walk-in,4,5,5,0,65715,m,2007-06-17,0.0,1,1991,2007,16,True
+40,HR,PG,Referral,3,4,4,1,42419,Male,2005-06-05,0.0,1,1986,2005,19,True
+45,HR,UG,Recruitment Agency,5,1,5,0,86750,Female,2010-09-18,0.0,1,1981,2010,29,True
+36,HR,UG,Recruitment Agency,4,5,4,0,65715,f,2018-06-21,0.0,1,1990,2018,28,True
+46,HR,PG,Recruitment Agency,3,5,7,0,42419,f,2020-11-22,0.0,0,1980,2020,40,True
+52,HR,UG,Referral,5,1,0,0,86750,f,2018-06-22,0.0,0,1974,2018,44,True
+45,Technology,PG,Referral,4,2,6,0,65715,m,2018-04-10,0.0,1,1981,2018,37,True
+49,Purchasing,PG,Referral,4,5,9,0,65715,Male,2016-11-13,0.0,0,1977,2016,39,True
+44,Marketing,UG,Referral,1,4,9,0,24076,f,2012-12-16,0.0,1,1982,2012,30,True
+51,Marketing,PG,Recruitment Agency,1,2,1,1,24076,Female,2017-02-16,0.0,1,1975,2017,42,True
+29,Marketing,PG,Recruitment Agency,5,4,8,1,86750,m,2020-02-11,0.0,1,1997,2020,23,True
+43,Marketing,PG,On-Campus,4,1,0,1,65715,Male,2005-11-03,0.0,1,1983,2005,22,True
+29,Technology,PG,Referral,2,1,9,0,29805,m,2017-04-12,0.0,1,1997,2017,20,True
+23,Sales,PG,Referral,1,5,5,0,24076,m,2015-10-12,0.0,0,2003,2015,12,True
+39,Purchasing,UG,Recruitment Agency,5,5,8,1,86750,Male,2016-12-05,0.0,1,1987,2016,29,True
+31,HR,PG,Walk-in,4,2,0,0,65715,m,2006-11-01,0.0,1,1995,2006,11,True
+52,Sales,PG,Recruitment Agency,4,4,3,1,65715,m,2009-09-29,0.0,1,1974,2009,35,True
+43,Marketing,PG,Referral,4,2,3,0,65715,Male,2006-09-10,0.0,0,1983,2006,23,True
+35,Sales,PG,On-Campus,5,3,8,0,86750,Male,2018-11-05,0.0,1,1991,2018,27,True
+43,Purchasing,PG,Walk-in,4,1,4,1,65715,f,2007-07-17,0.0,0,1983,2007,24,True
+41,HR,UG,Walk-in,1,1,4,1,24076,f,2005-01-12,0.0,1,1985,2005,20,True
+43,HR,PG,On-Campus,2,1,5,1,29805,f,2008-04-11,0.0,1,1983,2008,25,True
+41,Purchasing,UG,Referral,5,5,0,1,86750,m,2020-12-17,0.0,1,1985,2020,35,True
+47,Purchasing,UG,Recruitment Agency,2,2,0,1,29805,m,2016-10-31,0.0,1,1979,2016,37,True
+47,Marketing,UG,Walk-in,1,1,8,0,24076,f,2010-01-17,0.0,0,1979,2010,31,True
+44,HR,UG,Referral,5,2,2,0,86750,f,2013-08-13,0.0,0,1982,2013,31,True
+53,Sales,PG,Referral,2,5,3,0,29805,f,2009-06-19,0.0,1,1973,2009,36,True
+39,Technology,UG,Recruitment Agency,3,5,0,1,42419,f,2019-09-19,0.0,1,1987,2019,32,True
+45,Technology,UG,Walk-in,1,2,8,1,24076,m,2011-07-05,0.0,1,1981,2011,30,True
+45,Purchasing,PG,Referral,1,1,7,1,24076,f,2008-02-04,0.0,1,1981,2008,27,True
+54,Marketing,PG,Recruitment Agency,1,2,1,1,24076,m,2013-09-17,0.0,1,1972,2013,41,True
+52,Technology,PG,On-Campus,3,2,7,1,42419,f,2014-07-02,0.0,1,1974,2014,40,True
+32,HR,UG,Recruitment Agency,3,2,6,1,42419,f,2019-04-24,0.0,1,1994,2019,25,True
+32,Purchasing,PG,On-Campus,4,3,5,0,65715,Female,2016-10-06,0.0,1,1994,2016,22,True
+36,Sales,PG,Walk-in,2,5,0,0,29805,m,2006-11-01,0.0,1,1990,2006,16,True
+30,Purchasing,UG,Recruitment Agency,4,4,6,0,65715,m,2017-07-29,0.0,0,1996,2017,21,True
+44,Sales,PG,Referral,2,4,9,0,29805,m,2007-05-13,0.0,0,1982,2007,25,True
+42,Purchasing,PG,Walk-in,3,3,6,0,42419,f,2007-08-13,0.0,1,1984,2007,23,True
+42,Purchasing,PG,Walk-in,3,2,8,1,42419,f,2008-07-18,0.0,1,1984,2008,24,True
+54,Purchasing,PG,Recruitment Agency,4,3,0,1,65715,m,2014-11-26,0.0,1,1972,2014,42,True
+40,Sales,UG,Referral,5,3,1,1,86750,m,2006-03-21,0.0,1,1986,2006,20,True
+36,Sales,PG,Walk-in,4,1,8,1,65715,f,2019-11-20,0.0,1,1990,2019,29,True
+40,Purchasing,PG,Recruitment Agency,2,5,8,1,29805,m,2008-10-12,0.0,0,1986,2008,22,True
+50,Technology,UG,Recruitment Agency,2,4,5,1,29805,Female,2019-05-19,0.0,1,1976,2019,43,True
+36,Marketing,PG,Walk-in,1,2,5,0,24076,f,2007-09-03,0.0,1,1990,2007,17,True
+42,Marketing,UG,Referral,2,4,3,1,29805,m,2016-11-04,0.0,0,1984,2016,32,True
+43,Marketing,PG,Referral,2,3,3,1,29805,m,2020-04-26,0.0,0,1983,2020,37,True
+46,Sales,UG,Walk-in,5,5,4,1,86750,Male,2006-07-02,0.0,1,1980,2006,26,True
+37,Sales,UG,Recruitment Agency,3,4,2,1,42419,m,2014-10-26,0.0,1,1989,2014,25,True
+44,Technology,UG,Referral,2,4,0,0,29805,m,2019-03-25,0.0,1,1982,2019,37,True
+52,Marketing,UG,Referral,3,3,0,0,42419,Female,2017-09-14,0.0,1,1974,2017,43,True
+53,Marketing,PG,Referral,4,5,6,1,65715,Male,2008-01-21,0.0,1,1973,2008,35,True
+26,Purchasing,UG,On-Campus,1,1,0,0,24076,Male,2019-05-12,0.0,1,2000,2019,19,True
+35,Sales,PG,On-Campus,5,2,0,0,86750,f,2015-08-22,0.0,1,1991,2015,24,True
+49,Marketing,UG,Walk-in,3,4,2,1,42419,m,2007-09-22,0.0,0,1977,2007,30,True
+45,Technology,UG,Recruitment Agency,2,2,9,1,29805,m,2010-07-08,0.0,1,1981,2010,29,True
+40,Technology,UG,Recruitment Agency,3,1,3,1,42419,f,2005-11-15,0.0,1,1986,2005,19,True
+40,Marketing,PG,Referral,2,3,3,1,29805,f,2020-02-14,0.0,1,1986,2020,34,True
+34,Sales,UG,Referral,3,1,1,1,42419,f,2006-02-09,0.0,1,1992,2006,14,True
+45,Technology,PG,Walk-in,4,3,0,0,65715,Male,2004-10-04,0.09,1,1981,2004,23,True
+53,Purchasing,PG,Walk-in,4,4,2,1,65715,m,2011-10-29,0.0,1,1973,2011,38,True
+36,Technology,PG,Recruitment Agency,2,1,3,1,29805,f,2005-03-15,0.0,0,1990,2005,15,True
+34,HR,PG,On-Campus,2,2,2,1,29805,m,2005-04-27,0.0,1,1992,2005,13,True
+40,HR,PG,Walk-in,1,4,7,0,24076,f,2015-10-30,0.0,0,1986,2015,29,True
+46,Sales,PG,On-Campus,2,3,9,1,29805,m,2020-06-03,0.0,1,1980,2020,40,True
+34,Marketing,PG,On-Campus,1,4,0,1,24076,m,2006-03-17,0.0,1,1992,2006,14,True
+53,Sales,PG,Recruitment Agency,5,1,1,1,86750,m,2012-03-21,0.0,0,1973,2012,39,True
+33,Sales,PG,Walk-in,1,3,6,0,24076,f,2011-07-31,0.0,1,1993,2011,18,True
+31,Sales,UG,Recruitment Agency,4,2,3,1,65715,f,2013-01-14,0.0,0,1995,2013,18,True
+34,Purchasing,UG,Walk-in,1,3,7,1,24076,f,2010-04-06,0.0,1,1992,2010,18,True
+39,Purchasing,UG,Recruitment Agency,5,3,2,1,86750,Male,2013-03-20,0.0,0,1987,2013,26,True
+37,Purchasing,UG,Recruitment Agency,4,5,5,0,65715,m,2018-07-09,0.0,1,1989,2018,29,True
+47,Technology,UG,Recruitment Agency,3,3,8,1,42419,m,2019-04-19,0.0,1,1979,2019,40,True
+53,HR,PG,Referral,3,3,0,1,42419,Female,2016-08-16,0.0,0,1973,2016,43,True
+39,Sales,PG,On-Campus,1,4,0,1,24076,m,2012-02-07,0.0,1,1987,2012,25,True
+48,Technology,PG,Walk-in,1,2,7,0,24076,Male,2004-07-05,0.05,1,1978,2004,26,True
+51,HR,PG,Walk-in,5,4,2,1,86750,m,2008-02-25,0.0,0,1975,2008,33,True
+48,Marketing,PG,On-Campus,5,4,4,1,86750,Male,2019-10-26,0.0,1,1978,2019,41,True
+40,Purchasing,PG,Walk-in,2,1,0,1,29805,m,2006-06-14,0.0,1,1986,2006,20,True
+54,HR,PG,Referral,5,4,4,0,86750,Female,2009-07-13,0.0,0,1972,2009,37,True
+44,Marketing,UG,Recruitment Agency,2,5,5,0,29805,f,2017-01-25,0.0,1,1982,2017,35,True
+28,HR,UG,On-Campus,4,5,7,1,65715,m,2019-02-23,0.0,1,1998,2019,21,True
+39,Purchasing,UG,On-Campus,1,1,2,0,24076,m,2010-11-08,0.0,1,1987,2010,23,True
+45,Purchasing,UG,Recruitment Agency,4,2,2,0,65715,f,2013-07-26,0.0,0,1981,2013,32,True
+46,Technology,PG,On-Campus,5,2,9,0,86750,Male,2004-08-14,0.05,1,1980,2004,24,True
+40,Sales,PG,Referral,4,4,8,1,65715,f,2017-04-13,0.0,1,1986,2017,31,True
+30,HR,PG,Walk-in,4,4,3,1,65715,f,2008-04-09,0.0,1,1996,2008,12,True
+31,HR,UG,Walk-in,4,4,3,0,65715,f,2008-09-08,0.0,0,1995,2008,13,True
+38,Marketing,PG,Walk-in,5,2,6,0,86750,f,2004-09-16,0.01,1,1988,2004,16,True
+27,Purchasing,PG,Recruitment Agency,4,3,1,0,65715,f,2020-07-22,0.0,0,1999,2020,21,True
+34,HR,PG,Walk-in,2,5,7,1,29805,f,2013-01-14,0.0,1,1992,2013,21,True
+47,Purchasing,UG,Recruitment Agency,5,3,5,1,86750,Male,2019-01-06,0.0,1,1979,2019,40,True
+54,HR,PG,Recruitment Agency,4,3,2,0,65715,m,2015-08-09,0.0,1,1972,2015,43,True
+51,Technology,UG,On-Campus,5,1,8,0,86750,m,2020-02-25,0.0,1,1975,2020,45,True
+50,Sales,UG,On-Campus,3,3,4,0,42419,Male,2019-06-26,0.0,0,1976,2019,43,True
+33,HR,UG,On-Campus,2,1,7,0,29805,Female,2016-09-03,0.0,1,1993,2016,23,True
+47,Purchasing,UG,Recruitment Agency,4,4,6,1,65715,f,2019-10-17,0.0,0,1979,2019,40,True
+23,Technology,PG,On-Campus,3,1,7,0,42419,f,2015-05-05,0.0,1,2003,2015,12,True
+33,HR,UG,On-Campus,3,5,6,1,42419,m,2017-08-09,0.0,1,1993,2017,24,True
+41,Marketing,UG,Walk-in,5,4,2,0,86750,m,2005-07-22,0.0,0,1985,2005,20,True
+31,Sales,PG,Referral,3,3,1,0,42419,f,2006-03-29,0.0,1,1995,2006,11,True
+49,HR,PG,On-Campus,2,5,6,0,29805,m,2014-03-21,0.0,1,1977,2014,37,True
+24,Technology,UG,Referral,2,4,2,0,29805,f,2018-02-20,0.0,0,2002,2018,16,True
+34,Marketing,PG,On-Campus,1,4,2,0,24076,m,2020-10-20,0.0,1,1992,2020,28,True
+26,Technology,UG,Walk-in,4,1,1,1,65715,Male,2012-05-18,0.0,0,2000,2012,12,True
+26,Technology,UG,Recruitment Agency,3,4,3,0,42419,Male,2018-12-28,0.0,0,2000,2018,18,True
+31,Technology,PG,Referral,1,1,3,1,24076,Male,2024-06-01,0.0,1,1995,2024,29,True
+56,Marketing,UG,Referral,4,2,0,0,65715,m,2024-06-28,0.0,0,1970,2024,54,True
+28,Marketing,UG,Referral,2,4,3,1,29805,Female,2025-07-18,0.0,0,1998,2025,27,True
+40,Technology,PG,Referral,4,3,1,0,65715,f,2021-06-14,0.0,0,1986,2021,35,True
+44,Purchasing,PG,Recruitment Agency,2,4,2,1,29805,Male,2021-10-14,0.0,1,1982,2021,39,True
+28,Marketing,UG,Recruitment Agency,1,3,0,1,24076,f,2023-10-03,0.0,0,1998,2023,25,True
+54,HR,PG,Recruitment Agency,1,1,9,0,24076,Male,2022-07-19,0.0,1,1972,2022,50,True
+43,Sales,UG,Referral,2,2,9,0,29805,m,2025-10-04,0.0,1,1983,2025,42,True
+25,Marketing,UG,Recruitment Agency,3,1,3,1,42419,Male,2024-07-12,0.0,1,2001,2024,23,True
+35,Technology,UG,Referral,4,5,9,1,65715,f,2024-03-19,0.0,0,1991,2024,33,True
+51,HR,UG,Recruitment Agency,5,1,0,0,86750,Male,2023-03-20,0.0,1,1975,2023,48,True
+27,Technology,UG,Referral,2,5,1,0,29805,m,2023-01-04,0.0,0,1999,2023,24,True
+27,Technology,PG,Recruitment Agency,3,5,8,0,42419,Male,2023-01-26,0.0,1,1999,2023,24,True
+42,Purchasing,UG,Recruitment Agency,2,2,4,1,29805,m,2022-12-10,0.0,1,1984,2022,38,True
+43,Sales,PG,Recruitment Agency,3,3,6,1,42419,m,2022-08-08,0.0,1,1983,2022,39,True
+38,HR,UG,Recruitment Agency,5,3,0,0,86750,Female,2025-11-21,0.0,0,1988,2025,37,True
+46,Marketing,UG,On-Campus,5,2,3,0,86750,Female,2025-07-26,0.0,0,1980,2025,45,True
+40,Purchasing,UG,Referral,1,3,3,1,24076,f,2024-05-05,0.0,0,1986,2024,38,True
+30,Purchasing,UG,Referral,2,4,7,0,29805,Female,2023-07-29,0.0,1,1996,2023,27,True
+43,Marketing,PG,Recruitment Agency,1,5,5,1,24076,f,2021-10-22,0.0,0,1983,2021,38,True
+41,Marketing,UG,Recruitment Agency,5,1,5,0,86750,m,2024-05-23,0.0,1,1985,2024,39,True
+47,HR,UG,Referral,1,1,6,1,24076,Male,2025-12-18,0.0,0,1979,2025,46,True
+51,HR,UG,Recruitment Agency,3,1,9,0,42419,Female,2022-03-30,0.0,0,1975,2022,47,True
+41,Sales,PG,Walk-in,4,4,2,0,65715,f,2021-09-08,0.0,1,1985,2021,36,True
+39,Purchasing,PG,Referral,4,5,0,0,65715,m,2025-07-23,0.0,0,1987,2025,38,True
+40,Technology,UG,Recruitment Agency,4,2,5,1,65715,Male,2025-08-29,0.0,1,1986,2025,39,True
+53,HR,PG,Recruitment Agency,3,3,6,0,42419,Male,2025-10-30,0.0,1,1973,2025,52,True
+47,Sales,UG,Recruitment Agency,2,4,0,0,29805,f,2024-09-25,0.0,0,1979,2024,45,True
+56,Marketing,PG,Referral,5,2,2,1,86750,Female,2021-02-28,0.0,0,1970,2021,51,True
+35,Sales,PG,Recruitment Agency,5,4,5,1,86750,Male,2022-12-06,0.0,0,1991,2022,31,True
+27,Purchasing,PG,Recruitment Agency,2,3,9,0,29805,f,2025-04-14,0.0,0,1999,2025,26,True
+42,HR,UG,Recruitment Agency,3,2,3,0,42419,m,2024-10-18,0.0,1,1984,2024,40,True
+31,Sales,UG,On-Campus,5,1,1,0,86750,f,2025-04-04,0.0,1,1995,2025,30,True
+35,Technology,UG,Recruitment Agency,2,5,7,0,29805,Female,2023-09-27,0.0,1,1991,2023,32,True
+47,HR,PG,Recruitment Agency,3,1,3,1,42419,m,2022-03-21,0.0,1,1979,2022,43,True
+28,Marketing,UG,On-Campus,4,3,8,1,65715,f,2024-08-26,0.0,1,1998,2024,26,True
+45,Sales,PG,On-Campus,3,3,4,1,42419,Male,2021-10-28,0.0,1,1981,2021,40,True
+39,Purchasing,PG,Recruitment Agency,5,1,5,0,86750,f,2024-07-21,0.0,1,1987,2024,37,True
+49,Marketing,PG,Referral,5,3,2,1,86750,m,2023-07-19,0.0,0,1977,2023,46,True
+30,Marketing,PG,Referral,3,4,6,0,42419,Male,2021-12-08,0.0,1,1996,2021,25,True
+29,Sales,PG,On-Campus,5,4,5,1,86750,Female,2023-07-26,0.0,0,1997,2023,26,True
+34,HR,PG,Referral,2,5,2,0,29805,Female,2021-11-15,0.0,1,1992,2021,29,True
+35,Sales,PG,Recruitment Agency,3,3,4,0,42419,Male,2022-04-12,0.0,1,1991,2022,31,True
+43,Marketing,PG,Recruitment Agency,4,3,9,0,65715,Male,2021-11-09,0.0,0,1983,2021,38,True
+27,Purchasing,PG,Recruitment Agency,5,1,9,1,86750,Female,2022-07-02,0.0,1,1999,2022,23,True
+50,HR,UG,Referral,2,3,2,1,29805,Female,2023-08-05,0.0,1,1976,2023,47,True
+51,HR,PG,On-Campus,1,4,7,1,24076,Female,2021-08-15,0.0,1,1975,2021,46,True
+42,Marketing,UG,Referral,1,5,6,0,24076,Male,2024-01-03,0.0,1,1984,2024,40,True
+37,Marketing,PG,Recruitment Agency,4,1,1,0,65715,Male,2024-11-15,0.0,0,1989,2024,35,True
+46,Technology,PG,Referral,2,2,2,0,29805,Male,2023-03-27,0.0,1,1980,2023,43,True
+45,Purchasing,PG,Recruitment Agency,4,4,5,0,65715,Male,2021-12-25,0.0,1,1981,2021,40,True
+33,Marketing,UG,On-Campus,3,1,9,1,42419,Male,2025-02-12,0.0,1,1993,2025,32,True
+34,Sales,UG,Recruitment Agency,4,4,4,1,65715,f,2025-04-27,0.0,1,1992,2025,33,True
+48,Marketing,UG,Recruitment Agency,5,3,7,1,86750,Female,2021-03-25,0.0,0,1978,2021,43,True
+33,HR,UG,Walk-in,2,5,9,1,29805,Male,2023-05-28,0.0,1,1993,2023,30,True
+56,Marketing,PG,Recruitment Agency,2,1,4,1,29805,Female,2022-07-09,0.0,1,1970,2022,52,True
+31,Technology,UG,Walk-in,1,3,4,0,24076,Male,2022-08-31,0.0,1,1995,2022,27,True
+51,Purchasing,UG,Recruitment Agency,3,4,4,0,42419,f,2025-12-28,0.0,1,1975,2025,50,True
+25,Sales,PG,Recruitment Agency,3,5,5,0,42419,f,2023-01-14,0.0,0,2001,2023,22,True
+26,Sales,UG,Referral,5,2,2,1,86750,Male,2024-06-15,0.0,1,2000,2024,24,True
+53,Purchasing,PG,Recruitment Agency,4,4,9,1,65715,Male,2021-03-27,0.0,0,1973,2021,48,True
+39,Sales,UG,Recruitment Agency,5,2,8,1,86750,m,2023-01-21,0.0,0,1987,2023,36,True
+48,HR,UG,Referral,4,4,3,0,65715,Male,2022-04-14,0.0,0,1978,2022,44,True
+47,Technology,UG,Recruitment Agency,4,5,2,1,65715,Male,2025-07-27,0.0,0,1979,2025,46,True
+32,Technology,PG,On-Campus,5,3,6,1,86750,Male,2025-04-16,0.0,1,1994,2025,31,True
+33,Purchasing,UG,Referral,2,4,1,0,29805,m,2021-06-04,0.0,0,1993,2021,28,True
+30,Purchasing,PG,Recruitment Agency,4,2,6,0,65715,f,2024-04-24,0.0,0,1996,2024,28,True
+28,Sales,PG,Recruitment Agency,5,5,5,0,86750,m,2023-04-21,0.0,0,1998,2023,25,True
+24,Marketing,PG,Referral,3,4,0,1,42419,Female,2024-09-14,0.0,0,2002,2024,22,True
+43,Purchasing,PG,Recruitment Agency,3,5,1,1,42419,Female,2025-03-11,0.0,0,1983,2025,42,True
+56,Sales,UG,On-Campus,1,2,1,0,24076,m,2025-04-03,0.0,0,1970,2025,55,True
+33,Purchasing,UG,Recruitment Agency,4,2,2,1,65715,m,2021-09-16,0.0,0,1993,2021,28,True
+51,HR,PG,Recruitment Agency,2,3,6,1,29805,m,2021-06-28,0.0,0,1975,2021,46,True
+39,HR,UG,On-Campus,4,1,1,0,65715,m,2022-11-10,0.0,0,1987,2022,35,True
+33,Sales,UG,Recruitment Agency,2,4,6,1,29805,m,2021-07-18,0.0,1,1993,2021,28,True
+35,HR,UG,Referral,3,2,3,1,42419,Female,2021-08-15,0.0,0,1991,2021,30,True
+23,Marketing,PG,Referral,4,2,6,1,65715,f,2024-06-15,0.0,0,2003,2024,21,True
+52,Technology,UG,Referral,1,5,7,0,24076,Male,2025-07-20,0.0,0,1974,2025,51,True
+23,Purchasing,UG,Walk-in,5,3,2,1,86750,f,2025-08-21,0.0,0,2003,2025,22,True
+26,HR,UG,Recruitment Agency,1,5,9,1,24076,Male,2023-12-04,0.0,1,2000,2023,23,True
+48,Purchasing,PG,On-Campus,4,4,5,0,65715,m,2023-11-09,0.0,0,1978,2023,45,True
+30,Purchasing,UG,On-Campus,1,1,5,1,24076,Female,2021-10-25,0.0,1,1996,2021,25,True
+47,Purchasing,UG,Recruitment Agency,3,5,2,0,42419,m,2022-10-20,0.0,1,1979,2022,43,True
+29,Technology,UG,On-Campus,5,3,6,0,86750,f,2021-05-11,0.0,0,1997,2021,24,True
+49,Purchasing,UG,Recruitment Agency,3,5,4,1,42419,Male,2024-02-29,0.0,0,1977,2024,47,True
+41,HR,UG,On-Campus,5,5,1,0,86750,m,2023-03-08,0.0,0,1985,2023,38,True
+48,Purchasing,UG,Recruitment Agency,4,5,5,0,65715,f,2024-01-27,0.0,0,1978,2024,46,True
+51,Sales,PG,On-Campus,1,2,0,0,24076,Male,2024-05-31,0.0,0,1975,2024,49,True
+42,Marketing,UG,On-Campus,2,5,3,0,29805,Female,2021-07-27,0.0,0,1984,2021,37,True
+30,HR,PG,Recruitment Agency,5,4,4,1,86750,f,2021-06-10,0.0,0,1996,2021,25,True
+42,Purchasing,PG,Recruitment Agency,5,3,4,0,86750,m,2021-12-07,0.0,0,1984,2021,37,True
+34,Purchasing,UG,On-Campus,3,4,6,1,42419,m,2022-11-04,0.0,0,1992,2022,30,True
+52,HR,UG,On-Campus,2,5,9,0,29805,Female,2022-03-28,0.0,0,1974,2022,48,True
+49,Marketing,PG,Referral,4,5,7,0,65715,Female,2025-08-06,0.0,0,1977,2025,48,True
+52,HR,UG,Referral,5,2,0,1,86750,m,2022-06-16,0.0,1,1974,2022,48,True
+37,Sales,UG,Referral,3,4,5,0,42419,f,2023-05-06,0.0,0,1989,2023,34,True
+23,Sales,UG,On-Campus,3,3,2,1,42419,Male,2024-08-09,0.0,1,2003,2024,21,True
+44,Marketing,UG,Referral,4,3,6,1,65715,Female,2022-03-05,0.0,0,1982,2022,40,True
+26,Sales,UG,Referral,4,2,6,1,65715,Male,2024-05-26,0.0,1,2000,2024,24,True
+28,Sales,PG,Walk-in,3,2,3,0,42419,Female,2021-02-11,0.0,0,1998,2021,23,True
+30,Purchasing,UG,Walk-in,4,5,6,0,65715,Male,2023-09-18,0.0,1,1996,2023,27,True
+35,Purchasing,UG,Recruitment Agency,2,4,5,0,29805,Male,2025-05-21,0.0,1,1991,2025,34,True
+41,Marketing,PG,Recruitment Agency,5,5,9,0,86750,m,2024-12-06,0.0,1,1985,2024,39,True
+35,Technology,PG,Recruitment Agency,3,4,9,1,42419,f,2025-10-14,0.0,0,1991,2025,34,True
+34,HR,PG,Recruitment Agency,5,1,2,1,86750,Female,2021-04-28,0.0,0,1992,2021,29,True
+36,HR,PG,Recruitment Agency,1,1,9,1,24076,Male,2022-02-25,0.0,1,1990,2022,32,True
+53,Purchasing,UG,Recruitment Agency,2,4,9,1,29805,Female,2022-10-24,0.0,1,1973,2022,49,True
+39,Purchasing,UG,Recruitment Agency,2,3,9,1,29805,Female,2021-04-29,0.0,0,1987,2021,34,True
+36,Marketing,UG,Referral,1,2,1,0,24076,m,2021-12-07,0.0,1,1990,2021,31,True
+55,HR,UG,Recruitment Agency,4,1,2,0,65715,m,2025-03-17,0.0,1,1971,2025,54,True
+33,Sales,PG,On-Campus,5,1,2,1,86750,Female,2025-08-06,0.0,1,1993,2025,32,True
+35,Technology,PG,Referral,2,5,8,1,29805,Female,2025-04-23,0.0,1,1991,2025,34,True
+48,Purchasing,UG,Recruitment Agency,4,4,6,1,65715,f,2021-11-01,0.0,1,1978,2021,43,True
+45,Marketing,PG,Recruitment Agency,1,2,2,0,24076,Female,2024-06-24,0.0,1,1981,2024,43,True
+31,Marketing,PG,Referral,3,4,1,0,42419,Female,2021-07-10,0.0,0,1995,2021,26,True
+29,Marketing,UG,Referral,5,3,6,0,86750,m,2024-10-21,0.0,0,1997,2024,27,True
+45,Purchasing,UG,Recruitment Agency,3,2,5,1,42419,f,2024-12-15,0.0,1,1981,2024,43,True
+40,Marketing,PG,On-Campus,3,3,7,1,42419,f,2022-03-05,0.0,1,1986,2022,36,True
+29,Sales,UG,Recruitment Agency,4,5,1,1,65715,Male,2025-06-02,0.0,0,1997,2025,28,True
+39,HR,PG,Recruitment Agency,1,1,6,0,24076,Female,2025-08-13,0.0,1,1987,2025,38,True
+49,HR,PG,On-Campus,5,4,2,0,86750,m,2023-11-07,0.0,1,1977,2023,46,True
+24,Technology,UG,On-Campus,1,5,0,1,24076,m,2023-08-20,0.0,1,2002,2023,21,True
+42,HR,UG,Recruitment Agency,4,2,7,0,65715,Male,2023-08-04,0.0,1,1984,2023,39,True
+25,Sales,PG,Recruitment Agency,1,5,6,0,24076,f,2024-01-24,0.0,1,2001,2024,23,True
+29,Technology,UG,Referral,4,3,4,0,65715,m,2025-07-31,0.0,0,1997,2025,28,True
+54,HR,PG,On-Campus,1,5,0,0,24076,f,2024-11-18,0.0,1,1972,2024,52,True
+42,HR,PG,Recruitment Agency,1,4,9,0,24076,m,2023-09-17,0.0,1,1984,2023,39,True
+28,Sales,PG,Walk-in,3,2,9,1,42419,f,2021-09-28,0.0,1,1998,2021,23,True
+31,Purchasing,UG,Recruitment Agency,1,3,1,0,24076,m,2022-03-12,0.0,0,1995,2022,27,True
+56,Marketing,PG,Recruitment Agency,2,1,9,0,29805,f,2021-01-19,0.0,0,1970,2021,51,True
+25,HR,UG,Recruitment Agency,1,2,8,1,24076,Female,2024-11-19,0.0,1,2001,2024,23,True
+42,Marketing,UG,Recruitment Agency,2,4,7,0,29805,m,2021-09-19,0.0,0,1984,2021,37,True
+32,Purchasing,UG,Recruitment Agency,2,2,5,1,29805,Male,2025-03-28,0.0,1,1994,2025,31,True
+50,Purchasing,PG,On-Campus,5,1,7,1,86750,Female,2021-02-03,0.0,0,1976,2021,45,True
+25,Purchasing,PG,Referral,1,2,8,1,24076,Female,2021-03-23,0.0,1,2001,2021,20,True
+34,HR,UG,Recruitment Agency,5,4,9,1,86750,f,2024-10-23,0.0,0,1992,2024,32,True
+46,HR,UG,Recruitment Agency,2,2,0,1,29805,Female,2021-04-18,0.0,1,1980,2021,41,True
+23,Purchasing,PG,Recruitment Agency,1,2,9,1,24076,m,2024-03-07,0.0,1,2003,2024,21,True
+37,HR,UG,On-Campus,4,3,3,0,65715,f,2024-08-12,0.0,1,1989,2024,35,True
+27,Sales,PG,Recruitment Agency,5,2,5,0,86750,f,2023-03-27,0.0,1,1999,2023,24,True
+51,Technology,PG,Recruitment Agency,1,1,9,1,24076,f,2022-01-17,0.0,0,1975,2022,47,True
+33,Sales,PG,Recruitment Agency,5,5,9,1,86750,f,2022-02-03,0.0,0,1993,2022,29,True
+36,Technology,PG,Recruitment Agency,3,5,5,1,42419,f,2023-01-22,0.0,1,1990,2023,33,True
+51,HR,UG,Referral,5,1,5,0,86750,Female,2025-12-18,0.0,0,1975,2025,50,True
+46,HR,UG,On-Campus,1,1,1,0,24076,Female,2021-07-20,0.0,0,1980,2021,41,True
+48,Marketing,PG,Recruitment Agency,5,5,1,1,86750,f,2023-10-14,0.0,1,1978,2023,45,True
+50,Sales,UG,Recruitment Agency,2,1,6,1,29805,m,2024-05-27,0.0,1,1976,2024,48,True
+23,Technology,UG,Referral,4,4,1,0,65715,Male,2022-01-27,0.0,0,2003,2022,19,True
+42,HR,UG,Referral,5,5,0,1,86750,m,2023-05-27,0.0,1,1984,2023,39,True
+40,Marketing,PG,On-Campus,5,1,1,0,86750,m,2021-04-12,0.0,0,1986,2021,35,True
+54,Marketing,PG,Recruitment Agency,3,2,0,1,42419,Male,2023-10-22,0.0,1,1972,2023,51,True
+34,Marketing,UG,Recruitment Agency,3,3,3,0,42419,Female,2024-12-25,0.0,0,1992,2024,32,True
+43,Sales,UG,Referral,3,4,7,0,42419,f,2024-01-26,0.0,0,1983,2024,41,True
+23,Marketing,PG,On-Campus,3,2,5,1,42419,Female,2022-02-21,0.0,1,2003,2022,19,True
+32,Purchasing,PG,Recruitment Agency,5,3,7,1,86750,Male,2025-08-19,0.0,0,1994,2025,31,True
+30,HR,UG,Referral,3,3,0,0,42419,Male,2025-01-10,0.0,1,1996,2025,29,True
+40,Marketing,PG,On-Campus,5,3,9,1,86750,m,2023-07-09,0.0,1,1986,2023,37,True
+50,Technology,UG,Recruitment Agency,5,4,2,0,86750,f,2025-08-04,0.0,1,1976,2025,49,True
+46,Marketing,UG,Recruitment Agency,3,4,3,0,42419,f,2022-04-04,0.0,1,1980,2022,42,True
+55,Purchasing,PG,Referral,3,2,8,0,42419,m,2024-05-15,0.0,0,1971,2024,53,True
+49,Sales,UG,Recruitment Agency,3,1,1,0,42419,Female,2022-09-27,0.0,1,1977,2022,45,True
+24,Sales,UG,On-Campus,5,4,1,0,86750,m,2021-08-31,0.0,0,2002,2021,19,True
+47,HR,PG,Recruitment Agency,5,4,8,0,86750,m,2023-09-07,0.0,0,1979,2023,44,True
+52,Technology,UG,On-Campus,1,5,9,0,24076,m,2025-11-08,0.0,0,1974,2025,51,True
+47,Marketing,UG,Recruitment Agency,4,5,9,1,65715,m,2021-12-20,0.0,1,1979,2021,42,True
+23,Purchasing,UG,On-Campus,5,1,6,1,86750,Female,2022-11-02,0.0,1,2003,2022,19,True
+35,Marketing,UG,Referral,5,2,4,1,86750,Female,2022-06-15,0.0,1,1991,2022,31,True
+30,Purchasing,UG,On-Campus,1,5,4,1,24076,m,2023-12-03,0.0,1,1996,2023,27,True
+36,Purchasing,PG,Recruitment Agency,4,1,0,0,65715,f,2023-10-26,0.0,0,1990,2023,33,True
+44,Purchasing,PG,Recruitment Agency,1,2,6,0,24076,Female,2021-12-20,0.0,0,1982,2021,39,True
+46,Sales,UG,Recruitment Agency,4,3,5,1,65715,m,2023-01-10,0.0,1,1980,2023,43,True
+42,Sales,UG,On-Campus,3,3,5,1,42419,m,2023-07-10,0.0,1,1984,2023,39,True
+48,Purchasing,PG,Recruitment Agency,5,2,1,0,86750,Female,2023-06-19,0.0,1,1978,2023,45,True
+54,Purchasing,PG,Referral,4,1,9,1,65715,f,2024-11-20,0.0,1,1972,2024,52,True
+53,Marketing,UG,Recruitment Agency,3,3,4,0,42419,Male,2021-11-20,0.0,0,1973,2021,48,True
+34,Technology,UG,On-Campus,3,1,1,1,42419,m,2023-08-16,0.0,0,1992,2023,31,True
+38,HR,PG,Walk-in,4,4,3,0,65715,Male,2022-02-11,0.0,1,1988,2022,34,True
+53,Purchasing,UG,Recruitment Agency,2,4,5,1,29805,Male,2024-08-07,0.0,1,1973,2024,51,True
+42,HR,PG,Recruitment Agency,3,3,0,1,42419,f,2024-05-08,0.0,1,1984,2024,40,True
+32,Technology,PG,Recruitment Agency,3,5,2,0,42419,f,2024-11-15,0.0,1,1994,2024,30,True
+36,Marketing,UG,On-Campus,5,1,0,1,86750,Female,2022-01-02,0.0,0,1990,2022,32,True
+55,Sales,UG,Recruitment Agency,5,2,0,1,86750,Female,2022-01-29,0.0,1,1971,2022,51,True
+33,Sales,UG,Referral,5,2,8,0,86750,Female,2021-06-26,0.0,1,1993,2021,28,True
+51,Marketing,UG,Referral,2,2,4,1,29805,m,2022-06-10,0.0,1,1975,2022,47,True
+23,Technology,PG,Recruitment Agency,5,2,5,0,86750,Male,2021-01-19,0.0,1,2003,2021,18,True
+25,Technology,PG,On-Campus,4,1,9,1,65715,Male,2024-03-13,0.0,1,2001,2024,23,True
+50,Purchasing,PG,Referral,2,2,9,0,29805,m,2025-08-14,0.0,1,1976,2025,49,True
+53,Marketing,PG,Recruitment Agency,1,5,6,0,24076,Male,2023-01-22,0.0,1,1973,2023,50,True
+29,HR,PG,Referral,5,5,3,1,86750,f,2022-10-26,0.0,1,1997,2022,25,True
+23,Technology,PG,Referral,5,3,6,0,86750,f,2024-11-17,0.0,0,2003,2024,21,True
+45,Marketing,PG,On-Campus,3,5,2,0,42419,Female,2024-12-22,0.0,0,1981,2024,43,True
+37,Technology,UG,Recruitment Agency,5,4,9,0,86750,m,2024-02-05,0.0,0,1989,2024,35,True
+24,Sales,UG,Recruitment Agency,1,2,3,1,24076,m,2024-02-22,0.0,1,2002,2024,22,True
+31,HR,UG,Recruitment Agency,4,5,9,1,65715,f,2023-04-27,0.0,0,1995,2023,28,True
+41,Technology,UG,Referral,5,2,6,0,86750,Female,2022-08-03,0.0,0,1985,2022,37,True
+41,Purchasing,PG,Recruitment Agency,3,3,1,0,42419,m,2025-07-23,0.0,0,1985,2025,40,True
+49,Purchasing,PG,Recruitment Agency,4,4,2,1,65715,m,2021-03-27,0.0,0,1977,2021,44,True
+36,Technology,PG,Referral,5,2,0,0,86750,f,2021-04-25,0.0,1,1990,2021,31,True
+49,Purchasing,UG,Referral,4,5,4,0,65715,m,2024-10-14,0.0,1,1977,2024,47,True
+51,Purchasing,PG,On-Campus,3,3,2,1,42419,Female,2024-03-30,0.0,1,1975,2024,49,True
